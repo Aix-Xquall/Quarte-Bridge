@@ -1,0 +1,1663 @@
+{
+  "violation_count": 66,
+  "violations": [
+    {
+      "name": "0035: Pad / Pad",
+      "description": "",
+      "rule": "UnRoutedNet",
+      "x_mils": 1114.1732,
+      "y_mils": 1187.4016,
+      "layer": "TopLayer",
+      "primitive1": {
+        "detail": "Net:AGND_A X-Size:45.276mil Y-Size:70.866mil Hole Type:Round Hole:0mil",
+        "type": "pad",
+        "net": "AGND_A",
+        "layer": "BottomLayer",
+        "x_mils": 1114.1732,
+        "y_mils": 1187.4016
+      },
+      "primitive2": {
+        "detail": "Net:AGND_A X-Size:45.276mil Y-Size:70.866mil Hole Type:Round Hole:0mil",
+        "type": "pad",
+        "net": "AGND_A",
+        "layer": "TopLayer",
+        "x_mils": 1114.1732,
+        "y_mils": 1187.4016
+      }
+    },
+    {
+      "name": "0034: Pad / Pad",
+      "description": "",
+      "rule": "UnRoutedNet",
+      "x_mils": 830.7087,
+      "y_mils": 1187.4016,
+      "layer": "TopLayer",
+      "primitive1": {
+        "detail": "Net:AGND_A X-Size:45.276mil Y-Size:70.866mil Hole Type:Round Hole:0mil",
+        "type": "pad",
+        "net": "AGND_A",
+        "layer": "BottomLayer",
+        "x_mils": 830.7087,
+        "y_mils": 1187.4016
+      },
+      "primitive2": {
+        "detail": "Net:AGND_A X-Size:45.276mil Y-Size:70.866mil Hole Type:Round Hole:0mil",
+        "type": "pad",
+        "net": "AGND_A",
+        "layer": "TopLayer",
+        "x_mils": 830.7087,
+        "y_mils": 1187.4016
+      }
+    },
+    {
+      "name": "0038: Pad / Pad",
+      "description": "",
+      "rule": "UnRoutedNet",
+      "x_mils": 547.2441,
+      "y_mils": 1187.4016,
+      "layer": "TopLayer",
+      "primitive1": {
+        "detail": "Net:AGND_A X-Size:45.276mil Y-Size:70.866mil Hole Type:Round Hole:0mil",
+        "type": "pad",
+        "net": "AGND_A",
+        "layer": "BottomLayer",
+        "x_mils": 547.2441,
+        "y_mils": 1187.4016
+      },
+      "primitive2": {
+        "detail": "Net:AGND_A X-Size:45.276mil Y-Size:70.866mil Hole Type:Round Hole:0mil",
+        "type": "pad",
+        "net": "AGND_A",
+        "layer": "TopLayer",
+        "x_mils": 547.2441,
+        "y_mils": 1187.4016
+      }
+    },
+    {
+      "name": "0004: Pad / Pad",
+      "description": "",
+      "rule": "UnRoutedNet",
+      "x_mils": 1641.7323,
+      "y_mils": 1187.4016,
+      "layer": "TopLayer",
+      "primitive1": {
+        "detail": "Net:AGND_B X-Size:45.276mil Y-Size:70.866mil Hole Type:Round Hole:0mil",
+        "type": "pad",
+        "net": "AGND_B",
+        "layer": "BottomLayer",
+        "x_mils": 1641.7323,
+        "y_mils": 1187.4016
+      },
+      "primitive2": {
+        "detail": "Net:AGND_B X-Size:45.276mil Y-Size:70.866mil Hole Type:Round Hole:0mil",
+        "type": "pad",
+        "net": "AGND_B",
+        "layer": "TopLayer",
+        "x_mils": 1641.7323,
+        "y_mils": 1187.4016
+      }
+    },
+    {
+      "name": "0003: Pad / Pad",
+      "description": "",
+      "rule": "UnRoutedNet",
+      "x_mils": 1925.1969,
+      "y_mils": 1187.4016,
+      "layer": "TopLayer",
+      "primitive1": {
+        "detail": "Net:AGND_B X-Size:45.276mil Y-Size:70.866mil Hole Type:Round Hole:0mil",
+        "type": "pad",
+        "net": "AGND_B",
+        "layer": "BottomLayer",
+        "x_mils": 1925.1969,
+        "y_mils": 1187.4016
+      },
+      "primitive2": {
+        "detail": "Net:AGND_B X-Size:45.276mil Y-Size:70.866mil Hole Type:Round Hole:0mil",
+        "type": "pad",
+        "net": "AGND_B",
+        "layer": "TopLayer",
+        "x_mils": 1925.1969,
+        "y_mils": 1187.4016
+      }
+    },
+    {
+      "name": "0006: Pad / Pad",
+      "description": "",
+      "rule": "UnRoutedNet",
+      "x_mils": 2208.6614,
+      "y_mils": 1187.4016,
+      "layer": "TopLayer",
+      "primitive1": {
+        "detail": "Net:AGND_B X-Size:45.276mil Y-Size:70.866mil Hole Type:Round Hole:0mil",
+        "type": "pad",
+        "net": "AGND_B",
+        "layer": "BottomLayer",
+        "x_mils": 2208.6614,
+        "y_mils": 1187.4016
+      },
+      "primitive2": {
+        "detail": "Net:AGND_B X-Size:45.276mil Y-Size:70.866mil Hole Type:Round Hole:0mil",
+        "type": "pad",
+        "net": "AGND_B",
+        "layer": "TopLayer",
+        "x_mils": 2208.6614,
+        "y_mils": 1187.4016
+      }
+    },
+    {
+      "name": "0033: Pad / Pad",
+      "description": "",
+      "rule": "UnRoutedNet",
+      "x_mils": 263.7795,
+      "y_mils": 1187.4016,
+      "layer": "TopLayer",
+      "primitive1": {
+        "detail": "Net:AGND_A X-Size:45.276mil Y-Size:70.866mil Hole Type:Round Hole:0mil",
+        "type": "pad",
+        "net": "AGND_A",
+        "layer": "BottomLayer",
+        "x_mils": 263.7795,
+        "y_mils": 1187.4016
+      },
+      "primitive2": {
+        "detail": "Net:AGND_A X-Size:45.276mil Y-Size:70.866mil Hole Type:Round Hole:0mil",
+        "type": "pad",
+        "net": "AGND_A",
+        "layer": "TopLayer",
+        "x_mils": 263.7795,
+        "y_mils": 1187.4016
+      }
+    },
+    {
+      "name": "0007: Pad / Pad",
+      "description": "",
+      "rule": "UnRoutedNet",
+      "x_mils": 2492.126,
+      "y_mils": 1187.4016,
+      "layer": "TopLayer",
+      "primitive1": {
+        "detail": "Net:AGND_B X-Size:45.276mil Y-Size:70.866mil Hole Type:Round Hole:0mil",
+        "type": "pad",
+        "net": "AGND_B",
+        "layer": "BottomLayer",
+        "x_mils": 2492.126,
+        "y_mils": 1187.4016
+      },
+      "primitive2": {
+        "detail": "Net:AGND_B X-Size:45.276mil Y-Size:70.866mil Hole Type:Round Hole:0mil",
+        "type": "pad",
+        "net": "AGND_B",
+        "layer": "TopLayer",
+        "x_mils": 2492.126,
+        "y_mils": 1187.4016
+      }
+    },
+    {
+      "name": "0018: Pad / Pad",
+      "description": "",
+      "rule": "UnRoutedNet",
+      "x_mils": 2429.1338,
+      "y_mils": 1187.4016,
+      "layer": "TopLayer",
+      "primitive1": {
+        "detail": "Net:AGND_B X-Size:45.276mil Y-Size:70.866mil Hole Type:Round Hole:0mil",
+        "type": "pad",
+        "net": "AGND_B",
+        "layer": "TopLayer",
+        "x_mils": 2366.1417,
+        "y_mils": 1187.4016
+      },
+      "primitive2": {
+        "detail": "Net:AGND_B X-Size:45.276mil Y-Size:70.866mil Hole Type:Round Hole:0mil",
+        "type": "pad",
+        "net": "AGND_B",
+        "layer": "TopLayer",
+        "x_mils": 2492.126,
+        "y_mils": 1187.4016
+      }
+    },
+    {
+      "name": "0028: Pad / Pad",
+      "description": "",
+      "rule": "UnRoutedNet",
+      "x_mils": 2287.4015,
+      "y_mils": 1187.4016,
+      "layer": "TopLayer",
+      "primitive1": {
+        "detail": "Net:AGND_B X-Size:45.276mil Y-Size:70.866mil Hole Type:Round Hole:0mil",
+        "type": "pad",
+        "net": "AGND_B",
+        "layer": "TopLayer",
+        "x_mils": 2208.6614,
+        "y_mils": 1187.4016
+      },
+      "primitive2": {
+        "detail": "Net:AGND_B X-Size:45.276mil Y-Size:70.866mil Hole Type:Round Hole:0mil",
+        "type": "pad",
+        "net": "AGND_B",
+        "layer": "TopLayer",
+        "x_mils": 2366.1417,
+        "y_mils": 1187.4016
+      }
+    },
+    {
+      "name": "0051: Pad / Pad",
+      "description": "",
+      "rule": "UnRoutedNet",
+      "x_mils": 1177.1653,
+      "y_mils": 1187.4016,
+      "layer": "BottomLayer",
+      "primitive1": {
+        "detail": "Net:AGND_A X-Size:45.276mil Y-Size:70.866mil Hole Type:Round Hole:0mil",
+        "type": "pad",
+        "net": "AGND_A",
+        "layer": "BottomLayer",
+        "x_mils": 1114.1732,
+        "y_mils": 1187.4016
+      },
+      "primitive2": {
+        "detail": "Net:AGND_A X-Size:45.276mil Y-Size:70.866mil Hole Type:Round Hole:0mil",
+        "type": "pad",
+        "net": "AGND_A",
+        "layer": "BottomLayer",
+        "x_mils": 1240.1575,
+        "y_mils": 1187.4016
+      }
+    },
+    {
+      "name": "0040: Pad / Pad",
+      "description": "",
+      "rule": "UnRoutedNet",
+      "x_mils": 1240.1575,
+      "y_mils": 1187.4016,
+      "layer": "TopLayer",
+      "primitive1": {
+        "detail": "Net:AGND_A X-Size:45.276mil Y-Size:70.866mil Hole Type:Round Hole:0mil",
+        "type": "pad",
+        "net": "AGND_A",
+        "layer": "BottomLayer",
+        "x_mils": 1240.1575,
+        "y_mils": 1187.4016
+      },
+      "primitive2": {
+        "detail": "Net:AGND_A X-Size:45.276mil Y-Size:70.866mil Hole Type:Round Hole:0mil",
+        "type": "pad",
+        "net": "AGND_A",
+        "layer": "TopLayer",
+        "x_mils": 1240.1575,
+        "y_mils": 1187.4016
+      }
+    },
+    {
+      "name": "0061: Pad / Pad",
+      "description": "",
+      "rule": "UnRoutedNet",
+      "x_mils": 1035.433,
+      "y_mils": 1187.4016,
+      "layer": "BottomLayer",
+      "primitive1": {
+        "detail": "Net:AGND_A X-Size:45.276mil Y-Size:70.866mil Hole Type:Round Hole:0mil",
+        "type": "pad",
+        "net": "AGND_A",
+        "layer": "BottomLayer",
+        "x_mils": 956.6929,
+        "y_mils": 1187.4016
+      },
+      "primitive2": {
+        "detail": "Net:AGND_A X-Size:45.276mil Y-Size:70.866mil Hole Type:Round Hole:0mil",
+        "type": "pad",
+        "net": "AGND_A",
+        "layer": "BottomLayer",
+        "x_mils": 1114.1732,
+        "y_mils": 1187.4016
+      }
+    },
+    {
+      "name": "0048: Pad / Pad",
+      "description": "",
+      "rule": "UnRoutedNet",
+      "x_mils": 893.7008,
+      "y_mils": 1187.4016,
+      "layer": "BottomLayer",
+      "primitive1": {
+        "detail": "Net:AGND_A X-Size:45.276mil Y-Size:70.866mil Hole Type:Round Hole:0mil",
+        "type": "pad",
+        "net": "AGND_A",
+        "layer": "BottomLayer",
+        "x_mils": 830.7087,
+        "y_mils": 1187.4016
+      },
+      "primitive2": {
+        "detail": "Net:AGND_A X-Size:45.276mil Y-Size:70.866mil Hole Type:Round Hole:0mil",
+        "type": "pad",
+        "net": "AGND_A",
+        "layer": "BottomLayer",
+        "x_mils": 956.6929,
+        "y_mils": 1187.4016
+      }
+    },
+    {
+      "name": "0039: Pad / Pad",
+      "description": "",
+      "rule": "UnRoutedNet",
+      "x_mils": 956.6929,
+      "y_mils": 1187.4016,
+      "layer": "TopLayer",
+      "primitive1": {
+        "detail": "Net:AGND_A X-Size:45.276mil Y-Size:70.866mil Hole Type:Round Hole:0mil",
+        "type": "pad",
+        "net": "AGND_A",
+        "layer": "BottomLayer",
+        "x_mils": 956.6929,
+        "y_mils": 1187.4016
+      },
+      "primitive2": {
+        "detail": "Net:AGND_A X-Size:45.276mil Y-Size:70.866mil Hole Type:Round Hole:0mil",
+        "type": "pad",
+        "net": "AGND_A",
+        "layer": "TopLayer",
+        "x_mils": 956.6929,
+        "y_mils": 1187.4016
+      }
+    },
+    {
+      "name": "0062: Pad / Pad",
+      "description": "",
+      "rule": "UnRoutedNet",
+      "x_mils": 751.9685,
+      "y_mils": 1187.4016,
+      "layer": "BottomLayer",
+      "primitive1": {
+        "detail": "Net:AGND_A X-Size:45.276mil Y-Size:70.866mil Hole Type:Round Hole:0mil",
+        "type": "pad",
+        "net": "AGND_A",
+        "layer": "BottomLayer",
+        "x_mils": 673.2283,
+        "y_mils": 1187.4016
+      },
+      "primitive2": {
+        "detail": "Net:AGND_A X-Size:45.276mil Y-Size:70.866mil Hole Type:Round Hole:0mil",
+        "type": "pad",
+        "net": "AGND_A",
+        "layer": "BottomLayer",
+        "x_mils": 830.7087,
+        "y_mils": 1187.4016
+      }
+    },
+    {
+      "name": "0049: Pad / Pad",
+      "description": "",
+      "rule": "UnRoutedNet",
+      "x_mils": 610.2362,
+      "y_mils": 1187.4016,
+      "layer": "BottomLayer",
+      "primitive1": {
+        "detail": "Net:AGND_A X-Size:45.276mil Y-Size:70.866mil Hole Type:Round Hole:0mil",
+        "type": "pad",
+        "net": "AGND_A",
+        "layer": "BottomLayer",
+        "x_mils": 547.2441,
+        "y_mils": 1187.4016
+      },
+      "primitive2": {
+        "detail": "Net:AGND_A X-Size:45.276mil Y-Size:70.866mil Hole Type:Round Hole:0mil",
+        "type": "pad",
+        "net": "AGND_A",
+        "layer": "BottomLayer",
+        "x_mils": 673.2283,
+        "y_mils": 1187.4016
+      }
+    },
+    {
+      "name": "0037: Pad / Pad",
+      "description": "",
+      "rule": "UnRoutedNet",
+      "x_mils": 673.2283,
+      "y_mils": 1187.4016,
+      "layer": "TopLayer",
+      "primitive1": {
+        "detail": "Net:AGND_A X-Size:45.276mil Y-Size:70.866mil Hole Type:Round Hole:0mil",
+        "type": "pad",
+        "net": "AGND_A",
+        "layer": "BottomLayer",
+        "x_mils": 673.2283,
+        "y_mils": 1187.4016
+      },
+      "primitive2": {
+        "detail": "Net:AGND_A X-Size:45.276mil Y-Size:70.866mil Hole Type:Round Hole:0mil",
+        "type": "pad",
+        "net": "AGND_A",
+        "layer": "TopLayer",
+        "x_mils": 673.2283,
+        "y_mils": 1187.4016
+      }
+    },
+    {
+      "name": "0016: Pad / Pad",
+      "description": "",
+      "rule": "UnRoutedNet",
+      "x_mils": 1578.7401,
+      "y_mils": 1187.4016,
+      "layer": "TopLayer",
+      "primitive1": {
+        "detail": "Net:AGND_B X-Size:45.276mil Y-Size:70.866mil Hole Type:Round Hole:0mil",
+        "type": "pad",
+        "net": "AGND_B",
+        "layer": "TopLayer",
+        "x_mils": 1515.748,
+        "y_mils": 1187.4016
+      },
+      "primitive2": {
+        "detail": "Net:AGND_B X-Size:45.276mil Y-Size:70.866mil Hole Type:Round Hole:0mil",
+        "type": "pad",
+        "net": "AGND_B",
+        "layer": "TopLayer",
+        "x_mils": 1641.7323,
+        "y_mils": 1187.4016
+      }
+    },
+    {
+      "name": "0001: Pad / Pad",
+      "description": "",
+      "rule": "UnRoutedNet",
+      "x_mils": 1515.748,
+      "y_mils": 1187.4016,
+      "layer": "TopLayer",
+      "primitive1": {
+        "detail": "Net:AGND_B X-Size:45.276mil Y-Size:70.866mil Hole Type:Round Hole:0mil",
+        "type": "pad",
+        "net": "AGND_B",
+        "layer": "BottomLayer",
+        "x_mils": 1515.748,
+        "y_mils": 1187.4016
+      },
+      "primitive2": {
+        "detail": "Net:AGND_B X-Size:45.276mil Y-Size:70.866mil Hole Type:Round Hole:0mil",
+        "type": "pad",
+        "net": "AGND_B",
+        "layer": "TopLayer",
+        "x_mils": 1515.748,
+        "y_mils": 1187.4016
+      }
+    },
+    {
+      "name": "0017: Pad / Pad",
+      "description": "",
+      "rule": "UnRoutedNet",
+      "x_mils": 1862.2047,
+      "y_mils": 1187.4016,
+      "layer": "BottomLayer",
+      "primitive1": {
+        "detail": "Net:AGND_B X-Size:45.276mil Y-Size:70.866mil Hole Type:Round Hole:0mil",
+        "type": "pad",
+        "net": "AGND_B",
+        "layer": "BottomLayer",
+        "x_mils": 1799.2126,
+        "y_mils": 1187.4016
+      },
+      "primitive2": {
+        "detail": "Net:AGND_B X-Size:45.276mil Y-Size:70.866mil Hole Type:Round Hole:0mil",
+        "type": "pad",
+        "net": "AGND_B",
+        "layer": "BottomLayer",
+        "x_mils": 1925.1969,
+        "y_mils": 1187.4016
+      }
+    },
+    {
+      "name": "0029: Pad / Pad",
+      "description": "",
+      "rule": "UnRoutedNet",
+      "x_mils": 1720.4724,
+      "y_mils": 1187.4016,
+      "layer": "TopLayer",
+      "primitive1": {
+        "detail": "Net:AGND_B X-Size:45.276mil Y-Size:70.866mil Hole Type:Round Hole:0mil",
+        "type": "pad",
+        "net": "AGND_B",
+        "layer": "TopLayer",
+        "x_mils": 1641.7323,
+        "y_mils": 1187.4016
+      },
+      "primitive2": {
+        "detail": "Net:AGND_B X-Size:45.276mil Y-Size:70.866mil Hole Type:Round Hole:0mil",
+        "type": "pad",
+        "net": "AGND_B",
+        "layer": "TopLayer",
+        "x_mils": 1799.2126,
+        "y_mils": 1187.4016
+      }
+    },
+    {
+      "name": "0002: Pad / Pad",
+      "description": "",
+      "rule": "UnRoutedNet",
+      "x_mils": 1799.2126,
+      "y_mils": 1187.4016,
+      "layer": "TopLayer",
+      "primitive1": {
+        "detail": "Net:AGND_B X-Size:45.276mil Y-Size:70.866mil Hole Type:Round Hole:0mil",
+        "type": "pad",
+        "net": "AGND_B",
+        "layer": "BottomLayer",
+        "x_mils": 1799.2126,
+        "y_mils": 1187.4016
+      },
+      "primitive2": {
+        "detail": "Net:AGND_B X-Size:45.276mil Y-Size:70.866mil Hole Type:Round Hole:0mil",
+        "type": "pad",
+        "net": "AGND_B",
+        "layer": "TopLayer",
+        "x_mils": 1799.2126,
+        "y_mils": 1187.4016
+      }
+    },
+    {
+      "name": "0060: Pad / Pad",
+      "description": "",
+      "rule": "UnRoutedNet",
+      "x_mils": 468.5039,
+      "y_mils": 1187.4016,
+      "layer": "TopLayer",
+      "primitive1": {
+        "detail": "Net:AGND_A X-Size:45.276mil Y-Size:70.866mil Hole Type:Round Hole:0mil",
+        "type": "pad",
+        "net": "AGND_A",
+        "layer": "TopLayer",
+        "x_mils": 389.7638,
+        "y_mils": 1187.4016
+      },
+      "primitive2": {
+        "detail": "Net:AGND_A X-Size:45.276mil Y-Size:70.866mil Hole Type:Round Hole:0mil",
+        "type": "pad",
+        "net": "AGND_A",
+        "layer": "TopLayer",
+        "x_mils": 547.2441,
+        "y_mils": 1187.4016
+      }
+    },
+    {
+      "name": "0050: Pad / Pad",
+      "description": "",
+      "rule": "UnRoutedNet",
+      "x_mils": 326.7716,
+      "y_mils": 1187.4016,
+      "layer": "TopLayer",
+      "primitive1": {
+        "detail": "Net:AGND_A X-Size:45.276mil Y-Size:70.866mil Hole Type:Round Hole:0mil",
+        "type": "pad",
+        "net": "AGND_A",
+        "layer": "TopLayer",
+        "x_mils": 263.7795,
+        "y_mils": 1187.4016
+      },
+      "primitive2": {
+        "detail": "Net:AGND_A X-Size:45.276mil Y-Size:70.866mil Hole Type:Round Hole:0mil",
+        "type": "pad",
+        "net": "AGND_A",
+        "layer": "TopLayer",
+        "x_mils": 389.7638,
+        "y_mils": 1187.4016
+      }
+    },
+    {
+      "name": "0036: Pad / Pad",
+      "description": "",
+      "rule": "UnRoutedNet",
+      "x_mils": 389.7638,
+      "y_mils": 1187.4016,
+      "layer": "TopLayer",
+      "primitive1": {
+        "detail": "Net:AGND_A X-Size:45.276mil Y-Size:70.866mil Hole Type:Round Hole:0mil",
+        "type": "pad",
+        "net": "AGND_A",
+        "layer": "BottomLayer",
+        "x_mils": 389.7638,
+        "y_mils": 1187.4016
+      },
+      "primitive2": {
+        "detail": "Net:AGND_A X-Size:45.276mil Y-Size:70.866mil Hole Type:Round Hole:0mil",
+        "type": "pad",
+        "net": "AGND_A",
+        "layer": "TopLayer",
+        "x_mils": 389.7638,
+        "y_mils": 1187.4016
+      }
+    },
+    {
+      "name": "0027: Pad / Pad",
+      "description": "",
+      "rule": "UnRoutedNet",
+      "x_mils": 2003.937,
+      "y_mils": 1187.4016,
+      "layer": "TopLayer",
+      "primitive1": {
+        "detail": "Net:AGND_B X-Size:45.276mil Y-Size:70.866mil Hole Type:Round Hole:0mil",
+        "type": "pad",
+        "net": "AGND_B",
+        "layer": "TopLayer",
+        "x_mils": 1925.1969,
+        "y_mils": 1187.4016
+      },
+      "primitive2": {
+        "detail": "Net:AGND_B X-Size:45.276mil Y-Size:70.866mil Hole Type:Round Hole:0mil",
+        "type": "pad",
+        "net": "AGND_B",
+        "layer": "TopLayer",
+        "x_mils": 2082.6772,
+        "y_mils": 1187.4016
+      }
+    },
+    {
+      "name": "0015: Pad / Pad",
+      "description": "",
+      "rule": "UnRoutedNet",
+      "x_mils": 2145.6693,
+      "y_mils": 1187.4016,
+      "layer": "TopLayer",
+      "primitive1": {
+        "detail": "Net:AGND_B X-Size:45.276mil Y-Size:70.866mil Hole Type:Round Hole:0mil",
+        "type": "pad",
+        "net": "AGND_B",
+        "layer": "TopLayer",
+        "x_mils": 2082.6772,
+        "y_mils": 1187.4016
+      },
+      "primitive2": {
+        "detail": "Net:AGND_B X-Size:45.276mil Y-Size:70.866mil Hole Type:Round Hole:0mil",
+        "type": "pad",
+        "net": "AGND_B",
+        "layer": "TopLayer",
+        "x_mils": 2208.6614,
+        "y_mils": 1187.4016
+      }
+    },
+    {
+      "name": "0005: Pad / Pad",
+      "description": "",
+      "rule": "UnRoutedNet",
+      "x_mils": 2082.6772,
+      "y_mils": 1187.4016,
+      "layer": "TopLayer",
+      "primitive1": {
+        "detail": "Net:AGND_B X-Size:45.276mil Y-Size:70.866mil Hole Type:Round Hole:0mil",
+        "type": "pad",
+        "net": "AGND_B",
+        "layer": "BottomLayer",
+        "x_mils": 2082.6772,
+        "y_mils": 1187.4016
+      },
+      "primitive2": {
+        "detail": "Net:AGND_B X-Size:45.276mil Y-Size:70.866mil Hole Type:Round Hole:0mil",
+        "type": "pad",
+        "net": "AGND_B",
+        "layer": "TopLayer",
+        "x_mils": 2082.6772,
+        "y_mils": 1187.4016
+      }
+    },
+    {
+      "name": "0008: Pad / Pad",
+      "description": "",
+      "rule": "UnRoutedNet",
+      "x_mils": 2366.1417,
+      "y_mils": 1187.4016,
+      "layer": "TopLayer",
+      "primitive1": {
+        "detail": "Net:AGND_B X-Size:45.276mil Y-Size:70.866mil Hole Type:Round Hole:0mil",
+        "type": "pad",
+        "net": "AGND_B",
+        "layer": "BottomLayer",
+        "x_mils": 2366.1417,
+        "y_mils": 1187.4016
+      },
+      "primitive2": {
+        "detail": "Net:AGND_B X-Size:45.276mil Y-Size:70.866mil Hole Type:Round Hole:0mil",
+        "type": "pad",
+        "net": "AGND_B",
+        "layer": "TopLayer",
+        "x_mils": 2366.1417,
+        "y_mils": 1187.4016
+      }
+    },
+    {
+      "name": "0066: Pad / Pad",
+      "description": "",
+      "rule": "UnRoutedNet",
+      "x_mils": 1304.1339,
+      "y_mils": 945.7244,
+      "layer": "TopLayer",
+      "primitive1": {
+        "detail": "Net:AGND_A X-Size:45.276mil Y-Size:70.866mil Hole Type:Round Hole:0mil",
+        "type": "pad",
+        "net": "AGND_A",
+        "layer": "TopLayer",
+        "x_mils": 1240.1575,
+        "y_mils": 1187.4016
+      },
+      "primitive2": {
+        "detail": "Net:AGND_A X-Size:51.181mil Y-Size:51.181mil Hole Type:Round Hole:29.528mil",
+        "type": "pad",
+        "net": "AGND_A",
+        "layer": "MultiLayer",
+        "x_mils": 1377.9528,
+        "y_mils": 707
+      }
+    },
+    {
+      "name": "0053: Pad / Pad",
+      "description": "",
+      "rule": "UnRoutedNet",
+      "x_mils": 1152.9528,
+      "y_mils": 157,
+      "layer": "MultiLayer",
+      "primitive1": {
+        "detail": "Net:AGND_A X-Size:51.181mil Y-Size:51.181mil Hole Type:Round Hole:29.528mil",
+        "type": "pad",
+        "net": "AGND_A",
+        "layer": "MultiLayer",
+        "x_mils": 1127.9528,
+        "y_mils": 207
+      },
+      "primitive2": {
+        "detail": "Net:AGND_A X-Size:51.181mil Y-Size:51.181mil Hole Type:Round Hole:29.528mil",
+        "type": "pad",
+        "net": "AGND_A",
+        "layer": "MultiLayer",
+        "x_mils": 1177.9528,
+        "y_mils": 107
+      }
+    },
+    {
+      "name": "0032: Pad / Track",
+      "description": "",
+      "rule": "UnRoutedNet",
+      "x_mils": 2159.252,
+      "y_mils": 573.3819,
+      "layer": "BottomLayer",
+      "primitive1": {
+        "detail": "Net:AGND_B X-Size:51.181mil Y-Size:51.181mil Hole Type:Round Hole:29.528mil",
+        "type": "pad",
+        "net": "AGND_B",
+        "layer": "MultiLayer",
+        "x_mils": 1977.9528,
+        "y_mils": 507
+      },
+      "primitive2": {
+        "detail": "Track: (Net: AGND_B Width:11.811mil Length:234.442mil)",
+        "type": "track",
+        "net": "AGND_B",
+        "layer": "BottomLayer",
+        "x_mils": 2417.3228,
+        "y_mils": 551.1811
+      }
+    },
+    {
+      "name": "0045: Pad / Pad",
+      "description": "",
+      "rule": "UnRoutedNet",
+      "x_mils": 1127.9528,
+      "y_mils": 107,
+      "layer": "MultiLayer",
+      "primitive1": {
+        "detail": "Net:AGND_A X-Size:51.181mil Y-Size:51.181mil Hole Type:Round Hole:29.528mil",
+        "type": "pad",
+        "net": "AGND_A",
+        "layer": "MultiLayer",
+        "x_mils": 1077.9528,
+        "y_mils": 107
+      },
+      "primitive2": {
+        "detail": "Net:AGND_A X-Size:51.181mil Y-Size:51.181mil Hole Type:Round Hole:29.528mil",
+        "type": "pad",
+        "net": "AGND_A",
+        "layer": "MultiLayer",
+        "x_mils": 1177.9528,
+        "y_mils": 107
+      }
+    },
+    {
+      "name": "0064: Pad / Pad",
+      "description": "",
+      "rule": "UnRoutedNet",
+      "x_mils": 1377.9528,
+      "y_mils": 607,
+      "layer": "MultiLayer",
+      "primitive1": {
+        "detail": "Net:AGND_A X-Size:51.181mil Y-Size:51.181mil Hole Type:Round Hole:29.528mil",
+        "type": "pad",
+        "net": "AGND_A",
+        "layer": "MultiLayer",
+        "x_mils": 1377.9528,
+        "y_mils": 507
+      },
+      "primitive2": {
+        "detail": "Net:AGND_A X-Size:51.181mil Y-Size:51.181mil Hole Type:Round Hole:29.528mil",
+        "type": "pad",
+        "net": "AGND_A",
+        "layer": "MultiLayer",
+        "x_mils": 1377.9528,
+        "y_mils": 707
+      }
+    },
+    {
+      "name": "0031: Pad / Pad",
+      "description": "",
+      "rule": "UnRoutedNet",
+      "x_mils": 1852.9528,
+      "y_mils": 457,
+      "layer": "MultiLayer",
+      "primitive1": {
+        "detail": "Net:AGND_B X-Size:51.181mil Y-Size:51.181mil Hole Type:Round Hole:29.528mil",
+        "type": "pad",
+        "net": "AGND_B",
+        "layer": "MultiLayer",
+        "x_mils": 1727.9528,
+        "y_mils": 407
+      },
+      "primitive2": {
+        "detail": "Net:AGND_B X-Size:51.181mil Y-Size:51.181mil Hole Type:Round Hole:29.528mil",
+        "type": "pad",
+        "net": "AGND_B",
+        "layer": "MultiLayer",
+        "x_mils": 1977.9528,
+        "y_mils": 507
+      }
+    },
+    {
+      "name": "0013: Pad / Pad",
+      "description": "",
+      "rule": "UnRoutedNet",
+      "x_mils": 1677.9528,
+      "y_mils": 407,
+      "layer": "MultiLayer",
+      "primitive1": {
+        "detail": "Net:AGND_B X-Size:51.181mil Y-Size:51.181mil Hole Type:Round Hole:29.528mil",
+        "type": "pad",
+        "net": "AGND_B",
+        "layer": "MultiLayer",
+        "x_mils": 1627.9528,
+        "y_mils": 407
+      },
+      "primitive2": {
+        "detail": "Net:AGND_B X-Size:51.181mil Y-Size:51.181mil Hole Type:Round Hole:29.528mil",
+        "type": "pad",
+        "net": "AGND_B",
+        "layer": "MultiLayer",
+        "x_mils": 1727.9528,
+        "y_mils": 407
+      }
+    },
+    {
+      "name": "0020: Pad / Pad",
+      "description": "",
+      "rule": "UnRoutedNet",
+      "x_mils": 1652.9528,
+      "y_mils": 357,
+      "layer": "MultiLayer",
+      "primitive1": {
+        "detail": "Net:AGND_B X-Size:51.181mil Y-Size:51.181mil Hole Type:Round Hole:29.528mil",
+        "type": "pad",
+        "net": "AGND_B",
+        "layer": "MultiLayer",
+        "x_mils": 1627.9528,
+        "y_mils": 407
+      },
+      "primitive2": {
+        "detail": "Net:AGND_B X-Size:51.181mil Y-Size:51.181mil Hole Type:Round Hole:29.528mil",
+        "type": "pad",
+        "net": "AGND_B",
+        "layer": "MultiLayer",
+        "x_mils": 1677.9528,
+        "y_mils": 307
+      }
+    },
+    {
+      "name": "0012: Pad / Pad",
+      "description": "",
+      "rule": "UnRoutedNet",
+      "x_mils": 1577.9528,
+      "y_mils": 407,
+      "layer": "MultiLayer",
+      "primitive1": {
+        "detail": "Net:AGND_B X-Size:51.181mil Y-Size:51.181mil Hole Type:Round Hole:29.528mil",
+        "type": "pad",
+        "net": "AGND_B",
+        "layer": "MultiLayer",
+        "x_mils": 1527.9528,
+        "y_mils": 407
+      },
+      "primitive2": {
+        "detail": "Net:AGND_B X-Size:51.181mil Y-Size:51.181mil Hole Type:Round Hole:29.528mil",
+        "type": "pad",
+        "net": "AGND_B",
+        "layer": "MultiLayer",
+        "x_mils": 1627.9528,
+        "y_mils": 407
+      }
+    },
+    {
+      "name": "0024: Pad / Pad",
+      "description": "",
+      "rule": "UnRoutedNet",
+      "x_mils": 1552.9528,
+      "y_mils": 357,
+      "layer": "MultiLayer",
+      "primitive1": {
+        "detail": "Net:AGND_B X-Size:51.181mil Y-Size:51.181mil Hole Type:Round Hole:29.528mil",
+        "type": "pad",
+        "net": "AGND_B",
+        "layer": "MultiLayer",
+        "x_mils": 1527.9528,
+        "y_mils": 407
+      },
+      "primitive2": {
+        "detail": "Net:AGND_B X-Size:51.181mil Y-Size:51.181mil Hole Type:Round Hole:29.528mil",
+        "type": "pad",
+        "net": "AGND_B",
+        "layer": "MultiLayer",
+        "x_mils": 1577.9528,
+        "y_mils": 307
+      }
+    },
+    {
+      "name": "0009: Pad / Pad",
+      "description": "",
+      "rule": "UnRoutedNet",
+      "x_mils": 1477.9528,
+      "y_mils": 407,
+      "layer": "MultiLayer",
+      "primitive1": {
+        "detail": "Net:AGND_B X-Size:51.181mil Y-Size:51.181mil Hole Type:Round Hole:29.528mil",
+        "type": "pad",
+        "net": "AGND_B",
+        "layer": "MultiLayer",
+        "x_mils": 1427.9528,
+        "y_mils": 407
+      },
+      "primitive2": {
+        "detail": "Net:AGND_B X-Size:51.181mil Y-Size:51.181mil Hole Type:Round Hole:29.528mil",
+        "type": "pad",
+        "net": "AGND_B",
+        "layer": "MultiLayer",
+        "x_mils": 1527.9528,
+        "y_mils": 407
+      }
+    },
+    {
+      "name": "0063: Pad / Pad",
+      "description": "",
+      "rule": "UnRoutedNet",
+      "x_mils": 1377.9528,
+      "y_mils": 407,
+      "layer": "MultiLayer",
+      "primitive1": {
+        "detail": "Net:AGND_A X-Size:51.181mil Y-Size:51.181mil Hole Type:Round Hole:29.528mil",
+        "type": "pad",
+        "net": "AGND_A",
+        "layer": "MultiLayer",
+        "x_mils": 1377.9528,
+        "y_mils": 307
+      },
+      "primitive2": {
+        "detail": "Net:AGND_A X-Size:51.181mil Y-Size:51.181mil Hole Type:Round Hole:29.528mil",
+        "type": "pad",
+        "net": "AGND_A",
+        "layer": "MultiLayer",
+        "x_mils": 1377.9528,
+        "y_mils": 507
+      }
+    },
+    {
+      "name": "0058: Pad / Pad",
+      "description": "",
+      "rule": "UnRoutedNet",
+      "x_mils": 1352.9528,
+      "y_mils": 357,
+      "layer": "MultiLayer",
+      "primitive1": {
+        "detail": "Net:AGND_A X-Size:51.181mil Y-Size:51.181mil Hole Type:Round Hole:29.528mil",
+        "type": "pad",
+        "net": "AGND_A",
+        "layer": "MultiLayer",
+        "x_mils": 1327.9528,
+        "y_mils": 407
+      },
+      "primitive2": {
+        "detail": "Net:AGND_A X-Size:51.181mil Y-Size:51.181mil Hole Type:Round Hole:29.528mil",
+        "type": "pad",
+        "net": "AGND_A",
+        "layer": "MultiLayer",
+        "x_mils": 1377.9528,
+        "y_mils": 307
+      }
+    },
+    {
+      "name": "0047: Pad / Pad",
+      "description": "",
+      "rule": "UnRoutedNet",
+      "x_mils": 1277.9528,
+      "y_mils": 407,
+      "layer": "MultiLayer",
+      "primitive1": {
+        "detail": "Net:AGND_A X-Size:51.181mil Y-Size:51.181mil Hole Type:Round Hole:29.528mil",
+        "type": "pad",
+        "net": "AGND_A",
+        "layer": "MultiLayer",
+        "x_mils": 1227.9528,
+        "y_mils": 407
+      },
+      "primitive2": {
+        "detail": "Net:AGND_A X-Size:51.181mil Y-Size:51.181mil Hole Type:Round Hole:29.528mil",
+        "type": "pad",
+        "net": "AGND_A",
+        "layer": "MultiLayer",
+        "x_mils": 1327.9528,
+        "y_mils": 407
+      }
+    },
+    {
+      "name": "0042: Pad / Pad",
+      "description": "",
+      "rule": "UnRoutedNet",
+      "x_mils": 1177.9528,
+      "y_mils": 407,
+      "layer": "MultiLayer",
+      "primitive1": {
+        "detail": "Net:AGND_A X-Size:51.181mil Y-Size:51.181mil Hole Type:Round Hole:29.528mil",
+        "type": "pad",
+        "net": "AGND_A",
+        "layer": "MultiLayer",
+        "x_mils": 1127.9528,
+        "y_mils": 407
+      },
+      "primitive2": {
+        "detail": "Net:AGND_A X-Size:51.181mil Y-Size:51.181mil Hole Type:Round Hole:29.528mil",
+        "type": "pad",
+        "net": "AGND_A",
+        "layer": "MultiLayer",
+        "x_mils": 1227.9528,
+        "y_mils": 407
+      }
+    },
+    {
+      "name": "0054: Pad / Pad",
+      "description": "",
+      "rule": "UnRoutedNet",
+      "x_mils": 1152.9528,
+      "y_mils": 357,
+      "layer": "MultiLayer",
+      "primitive1": {
+        "detail": "Net:AGND_A X-Size:51.181mil Y-Size:51.181mil Hole Type:Round Hole:29.528mil",
+        "type": "pad",
+        "net": "AGND_A",
+        "layer": "MultiLayer",
+        "x_mils": 1127.9528,
+        "y_mils": 407
+      },
+      "primitive2": {
+        "detail": "Net:AGND_A X-Size:51.181mil Y-Size:51.181mil Hole Type:Round Hole:29.528mil",
+        "type": "pad",
+        "net": "AGND_A",
+        "layer": "MultiLayer",
+        "x_mils": 1177.9528,
+        "y_mils": 307
+      }
+    },
+    {
+      "name": "0055: Pad / Pad",
+      "description": "",
+      "rule": "UnRoutedNet",
+      "x_mils": 1102.9528,
+      "y_mils": 257,
+      "layer": "MultiLayer",
+      "primitive1": {
+        "detail": "Net:AGND_A X-Size:51.181mil Y-Size:51.181mil Hole Type:Round Hole:29.528mil",
+        "type": "pad",
+        "net": "AGND_A",
+        "layer": "MultiLayer",
+        "x_mils": 1077.9528,
+        "y_mils": 307
+      },
+      "primitive2": {
+        "detail": "Net:AGND_A X-Size:51.181mil Y-Size:51.181mil Hole Type:Round Hole:29.528mil",
+        "type": "pad",
+        "net": "AGND_A",
+        "layer": "MultiLayer",
+        "x_mils": 1127.9528,
+        "y_mils": 207
+      }
+    },
+    {
+      "name": "0044: Pad / Pad",
+      "description": "",
+      "rule": "UnRoutedNet",
+      "x_mils": 1077.9528,
+      "y_mils": 407,
+      "layer": "MultiLayer",
+      "primitive1": {
+        "detail": "Net:AGND_A X-Size:51.181mil Y-Size:51.181mil Hole Type:Round Hole:29.528mil",
+        "type": "pad",
+        "net": "AGND_A",
+        "layer": "MultiLayer",
+        "x_mils": 1027.9528,
+        "y_mils": 407
+      },
+      "primitive2": {
+        "detail": "Net:AGND_A X-Size:51.181mil Y-Size:51.181mil Hole Type:Round Hole:29.528mil",
+        "type": "pad",
+        "net": "AGND_A",
+        "layer": "MultiLayer",
+        "x_mils": 1127.9528,
+        "y_mils": 407
+      }
+    },
+    {
+      "name": "0056: Pad / Pad",
+      "description": "",
+      "rule": "UnRoutedNet",
+      "x_mils": 1052.9528,
+      "y_mils": 357,
+      "layer": "MultiLayer",
+      "primitive1": {
+        "detail": "Net:AGND_A X-Size:51.181mil Y-Size:51.181mil Hole Type:Round Hole:29.528mil",
+        "type": "pad",
+        "net": "AGND_A",
+        "layer": "MultiLayer",
+        "x_mils": 1027.9528,
+        "y_mils": 407
+      },
+      "primitive2": {
+        "detail": "Net:AGND_A X-Size:51.181mil Y-Size:51.181mil Hole Type:Round Hole:29.528mil",
+        "type": "pad",
+        "net": "AGND_A",
+        "layer": "MultiLayer",
+        "x_mils": 1077.9528,
+        "y_mils": 307
+      }
+    },
+    {
+      "name": "0065: Pad / Pad",
+      "description": "",
+      "rule": "UnRoutedNet",
+      "x_mils": 977.9528,
+      "y_mils": 107,
+      "layer": "MultiLayer",
+      "primitive1": {
+        "detail": "Net:AGND_A X-Size:51.181mil Y-Size:51.181mil Hole Type:Round Hole:29.528mil",
+        "type": "pad",
+        "net": "AGND_A",
+        "layer": "MultiLayer",
+        "x_mils": 877.9528,
+        "y_mils": 107
+      },
+      "primitive2": {
+        "detail": "Net:AGND_A X-Size:51.181mil Y-Size:51.181mil Hole Type:Round Hole:29.528mil",
+        "type": "pad",
+        "net": "AGND_A",
+        "layer": "MultiLayer",
+        "x_mils": 1077.9528,
+        "y_mils": 107
+      }
+    },
+    {
+      "name": "0021: Pad / Pad",
+      "description": "",
+      "rule": "UnRoutedNet",
+      "x_mils": 2002.9528,
+      "y_mils": 157,
+      "layer": "MultiLayer",
+      "primitive1": {
+        "detail": "Net:AGND_B X-Size:51.181mil Y-Size:51.181mil Hole Type:Round Hole:29.528mil",
+        "type": "pad",
+        "net": "AGND_B",
+        "layer": "MultiLayer",
+        "x_mils": 1977.9528,
+        "y_mils": 107
+      },
+      "primitive2": {
+        "detail": "Net:AGND_B X-Size:51.181mil Y-Size:51.181mil Hole Type:Round Hole:29.528mil",
+        "type": "pad",
+        "net": "AGND_B",
+        "layer": "MultiLayer",
+        "x_mils": 2027.9528,
+        "y_mils": 207
+      }
+    },
+    {
+      "name": "0010: Pad / Pad",
+      "description": "",
+      "rule": "UnRoutedNet",
+      "x_mils": 1927.9528,
+      "y_mils": 107,
+      "layer": "MultiLayer",
+      "primitive1": {
+        "detail": "Net:AGND_B X-Size:51.181mil Y-Size:51.181mil Hole Type:Round Hole:29.528mil",
+        "type": "pad",
+        "net": "AGND_B",
+        "layer": "MultiLayer",
+        "x_mils": 1877.9528,
+        "y_mils": 107
+      },
+      "primitive2": {
+        "detail": "Net:AGND_B X-Size:51.181mil Y-Size:51.181mil Hole Type:Round Hole:29.528mil",
+        "type": "pad",
+        "net": "AGND_B",
+        "layer": "MultiLayer",
+        "x_mils": 1977.9528,
+        "y_mils": 107
+      }
+    },
+    {
+      "name": "0030: Pad / Pad",
+      "description": "",
+      "rule": "UnRoutedNet",
+      "x_mils": 1777.9528,
+      "y_mils": 107,
+      "layer": "MultiLayer",
+      "primitive1": {
+        "detail": "Net:AGND_B X-Size:51.181mil Y-Size:51.181mil Hole Type:Round Hole:29.528mil",
+        "type": "pad",
+        "net": "AGND_B",
+        "layer": "MultiLayer",
+        "x_mils": 1677.9528,
+        "y_mils": 107
+      },
+      "primitive2": {
+        "detail": "Net:AGND_B X-Size:51.181mil Y-Size:51.181mil Hole Type:Round Hole:29.528mil",
+        "type": "pad",
+        "net": "AGND_B",
+        "layer": "MultiLayer",
+        "x_mils": 1877.9528,
+        "y_mils": 107
+      }
+    },
+    {
+      "name": "0023: Pad / Pad",
+      "description": "",
+      "rule": "UnRoutedNet",
+      "x_mils": 1602.9528,
+      "y_mils": 257,
+      "layer": "MultiLayer",
+      "primitive1": {
+        "detail": "Net:AGND_B X-Size:51.181mil Y-Size:51.181mil Hole Type:Round Hole:29.528mil",
+        "type": "pad",
+        "net": "AGND_B",
+        "layer": "MultiLayer",
+        "x_mils": 1577.9528,
+        "y_mils": 307
+      },
+      "primitive2": {
+        "detail": "Net:AGND_B X-Size:51.181mil Y-Size:51.181mil Hole Type:Round Hole:29.528mil",
+        "type": "pad",
+        "net": "AGND_B",
+        "layer": "MultiLayer",
+        "x_mils": 1627.9528,
+        "y_mils": 207
+      }
+    },
+    {
+      "name": "0022: Pad / Pad",
+      "description": "",
+      "rule": "UnRoutedNet",
+      "x_mils": 1652.9528,
+      "y_mils": 157,
+      "layer": "MultiLayer",
+      "primitive1": {
+        "detail": "Net:AGND_B X-Size:51.181mil Y-Size:51.181mil Hole Type:Round Hole:29.528mil",
+        "type": "pad",
+        "net": "AGND_B",
+        "layer": "MultiLayer",
+        "x_mils": 1627.9528,
+        "y_mils": 207
+      },
+      "primitive2": {
+        "detail": "Net:AGND_B X-Size:51.181mil Y-Size:51.181mil Hole Type:Round Hole:29.528mil",
+        "type": "pad",
+        "net": "AGND_B",
+        "layer": "MultiLayer",
+        "x_mils": 1677.9528,
+        "y_mils": 107
+      }
+    },
+    {
+      "name": "0011: Pad / Pad",
+      "description": "",
+      "rule": "UnRoutedNet",
+      "x_mils": 1627.9528,
+      "y_mils": 107,
+      "layer": "MultiLayer",
+      "primitive1": {
+        "detail": "Net:AGND_B X-Size:51.181mil Y-Size:51.181mil Hole Type:Round Hole:29.528mil",
+        "type": "pad",
+        "net": "AGND_B",
+        "layer": "MultiLayer",
+        "x_mils": 1577.9528,
+        "y_mils": 107
+      },
+      "primitive2": {
+        "detail": "Net:AGND_B X-Size:51.181mil Y-Size:51.181mil Hole Type:Round Hole:29.528mil",
+        "type": "pad",
+        "net": "AGND_B",
+        "layer": "MultiLayer",
+        "x_mils": 1677.9528,
+        "y_mils": 107
+      }
+    },
+    {
+      "name": "0026: Pad / Pad",
+      "description": "",
+      "rule": "UnRoutedNet",
+      "x_mils": 1502.9528,
+      "y_mils": 257,
+      "layer": "MultiLayer",
+      "primitive1": {
+        "detail": "Net:AGND_B X-Size:51.181mil Y-Size:51.181mil Hole Type:Round Hole:29.528mil",
+        "type": "pad",
+        "net": "AGND_B",
+        "layer": "MultiLayer",
+        "x_mils": 1477.9528,
+        "y_mils": 307
+      },
+      "primitive2": {
+        "detail": "Net:AGND_B X-Size:51.181mil Y-Size:51.181mil Hole Type:Round Hole:29.528mil",
+        "type": "pad",
+        "net": "AGND_B",
+        "layer": "MultiLayer",
+        "x_mils": 1527.9528,
+        "y_mils": 207
+      }
+    },
+    {
+      "name": "0025: Pad / Pad",
+      "description": "",
+      "rule": "UnRoutedNet",
+      "x_mils": 1552.9528,
+      "y_mils": 157,
+      "layer": "MultiLayer",
+      "primitive1": {
+        "detail": "Net:AGND_B X-Size:51.181mil Y-Size:51.181mil Hole Type:Round Hole:29.528mil",
+        "type": "pad",
+        "net": "AGND_B",
+        "layer": "MultiLayer",
+        "x_mils": 1527.9528,
+        "y_mils": 207
+      },
+      "primitive2": {
+        "detail": "Net:AGND_B X-Size:51.181mil Y-Size:51.181mil Hole Type:Round Hole:29.528mil",
+        "type": "pad",
+        "net": "AGND_B",
+        "layer": "MultiLayer",
+        "x_mils": 1577.9528,
+        "y_mils": 107
+      }
+    },
+    {
+      "name": "0014: Pad / Pad",
+      "description": "",
+      "rule": "UnRoutedNet",
+      "x_mils": 1527.9528,
+      "y_mils": 107,
+      "layer": "MultiLayer",
+      "primitive1": {
+        "detail": "Net:AGND_B X-Size:51.181mil Y-Size:51.181mil Hole Type:Round Hole:29.528mil",
+        "type": "pad",
+        "net": "AGND_B",
+        "layer": "MultiLayer",
+        "x_mils": 1477.9528,
+        "y_mils": 107
+      },
+      "primitive2": {
+        "detail": "Net:AGND_B X-Size:51.181mil Y-Size:51.181mil Hole Type:Round Hole:29.528mil",
+        "type": "pad",
+        "net": "AGND_B",
+        "layer": "MultiLayer",
+        "x_mils": 1577.9528,
+        "y_mils": 107
+      }
+    },
+    {
+      "name": "0019: Pad / Pad",
+      "description": "",
+      "rule": "UnRoutedNet",
+      "x_mils": 1452.9528,
+      "y_mils": 157,
+      "layer": "MultiLayer",
+      "primitive1": {
+        "detail": "Net:AGND_B X-Size:51.181mil Y-Size:51.181mil Hole Type:Round Hole:29.528mil",
+        "type": "pad",
+        "net": "AGND_B",
+        "layer": "MultiLayer",
+        "x_mils": 1427.9528,
+        "y_mils": 207
+      },
+      "primitive2": {
+        "detail": "Net:AGND_B X-Size:51.181mil Y-Size:51.181mil Hole Type:Round Hole:29.528mil",
+        "type": "pad",
+        "net": "AGND_B",
+        "layer": "MultiLayer",
+        "x_mils": 1477.9528,
+        "y_mils": 107
+      }
+    },
+    {
+      "name": "0059: Pad / Pad",
+      "description": "",
+      "rule": "UnRoutedNet",
+      "x_mils": 1302.9528,
+      "y_mils": 257,
+      "layer": "MultiLayer",
+      "primitive1": {
+        "detail": "Net:AGND_A X-Size:51.181mil Y-Size:51.181mil Hole Type:Round Hole:29.528mil",
+        "type": "pad",
+        "net": "AGND_A",
+        "layer": "MultiLayer",
+        "x_mils": 1277.9528,
+        "y_mils": 307
+      },
+      "primitive2": {
+        "detail": "Net:AGND_A X-Size:51.181mil Y-Size:51.181mil Hole Type:Round Hole:29.528mil",
+        "type": "pad",
+        "net": "AGND_A",
+        "layer": "MultiLayer",
+        "x_mils": 1327.9528,
+        "y_mils": 207
+      }
+    },
+    {
+      "name": "0057: Pad / Pad",
+      "description": "",
+      "rule": "UnRoutedNet",
+      "x_mils": 1352.9528,
+      "y_mils": 157,
+      "layer": "MultiLayer",
+      "primitive1": {
+        "detail": "Net:AGND_A X-Size:51.181mil Y-Size:51.181mil Hole Type:Round Hole:29.528mil",
+        "type": "pad",
+        "net": "AGND_A",
+        "layer": "MultiLayer",
+        "x_mils": 1327.9528,
+        "y_mils": 207
+      },
+      "primitive2": {
+        "detail": "Net:AGND_A X-Size:51.181mil Y-Size:51.181mil Hole Type:Round Hole:29.528mil",
+        "type": "pad",
+        "net": "AGND_A",
+        "layer": "MultiLayer",
+        "x_mils": 1377.9528,
+        "y_mils": 107
+      }
+    },
+    {
+      "name": "0043: Pad / Pad",
+      "description": "",
+      "rule": "UnRoutedNet",
+      "x_mils": 1227.9528,
+      "y_mils": 107,
+      "layer": "MultiLayer",
+      "primitive1": {
+        "detail": "Net:AGND_A X-Size:51.181mil Y-Size:51.181mil Hole Type:Round Hole:29.528mil",
+        "type": "pad",
+        "net": "AGND_A",
+        "layer": "MultiLayer",
+        "x_mils": 1177.9528,
+        "y_mils": 107
+      },
+      "primitive2": {
+        "detail": "Net:AGND_A X-Size:51.181mil Y-Size:51.181mil Hole Type:Round Hole:29.528mil",
+        "type": "pad",
+        "net": "AGND_A",
+        "layer": "MultiLayer",
+        "x_mils": 1277.9528,
+        "y_mils": 107
+      }
+    },
+    {
+      "name": "0046: Pad / Pad",
+      "description": "",
+      "rule": "UnRoutedNet",
+      "x_mils": 1327.9528,
+      "y_mils": 107,
+      "layer": "MultiLayer",
+      "primitive1": {
+        "detail": "Net:AGND_A X-Size:51.181mil Y-Size:51.181mil Hole Type:Round Hole:29.528mil",
+        "type": "pad",
+        "net": "AGND_A",
+        "layer": "MultiLayer",
+        "x_mils": 1277.9528,
+        "y_mils": 107
+      },
+      "primitive2": {
+        "detail": "Net:AGND_A X-Size:51.181mil Y-Size:51.181mil Hole Type:Round Hole:29.528mil",
+        "type": "pad",
+        "net": "AGND_A",
+        "layer": "MultiLayer",
+        "x_mils": 1377.9528,
+        "y_mils": 107
+      }
+    },
+    {
+      "name": "0052: Pad / Pad",
+      "description": "",
+      "rule": "UnRoutedNet",
+      "x_mils": 1202.9528,
+      "y_mils": 257,
+      "layer": "MultiLayer",
+      "primitive1": {
+        "detail": "Net:AGND_A X-Size:51.181mil Y-Size:51.181mil Hole Type:Round Hole:29.528mil",
+        "type": "pad",
+        "net": "AGND_A",
+        "layer": "MultiLayer",
+        "x_mils": 1177.9528,
+        "y_mils": 307
+      },
+      "primitive2": {
+        "detail": "Net:AGND_A X-Size:51.181mil Y-Size:51.181mil Hole Type:Round Hole:29.528mil",
+        "type": "pad",
+        "net": "AGND_A",
+        "layer": "MultiLayer",
+        "x_mils": 1227.9528,
+        "y_mils": 207
+      }
+    },
+    {
+      "name": "0041: Pad / Pad",
+      "description": "",
+      "rule": "UnRoutedNet",
+      "x_mils": 827.9528,
+      "y_mils": 107,
+      "layer": "MultiLayer",
+      "primitive1": {
+        "detail": "Net:AGND_A X-Size:51.181mil Y-Size:51.181mil Hole Type:Round Hole:29.528mil",
+        "type": "pad",
+        "net": "AGND_A",
+        "layer": "MultiLayer",
+        "x_mils": 777.9528,
+        "y_mils": 107
+      },
+      "primitive2": {
+        "detail": "Net:AGND_A X-Size:51.181mil Y-Size:51.181mil Hole Type:Round Hole:29.528mil",
+        "type": "pad",
+        "net": "AGND_A",
+        "layer": "MultiLayer",
+        "x_mils": 877.9528,
+        "y_mils": 107
+      }
+    }
+  ],
+  "mode": "batch",
+  "drc_triggered": true,
+  "drc_confirmed": true,
+  "batch_returned": false,
+  "report_present": true,
+  "report_path": "native-drc.html",
+  "report_counts": {
+    "warnings": 0,
+    "rule_violations": 66
+  },
+  "report_rules": [
+    {
+      "rule": "Clearance Constraint (Gap=78.74mil) (InNet('CHASSIS_GND')),(InNet('AGND_A') Or InNet('AGND_B'))",
+      "violations": 0
+    },
+    {
+      "rule": "Clearance Constraint (Gap=7.874mil) (All),(All)",
+      "violations": 0
+    },
+    {
+      "rule": "Short-Circuit Constraint (Allowed=No) (All),(All)",
+      "violations": 0
+    },
+    {
+      "rule": "Un-Routed Net Constraint ( (All) )",
+      "violations": 66
+    },
+    {
+      "rule": "Modified Polygon (Allow modified: No), (Allow shelved: No)",
+      "violations": 0
+    },
+    {
+      "rule": "Width Constraint (Min=8mil) (Max=40mil) (Preferred=24mil) (InNet('CHASSIS_GND'))",
+      "violations": 0
+    },
+    {
+      "rule": "Width Constraint (Min=7.874mil) (Max=23.622mil) (Preferred=7.874mil) (All)",
+      "violations": 0
+    },
+    {
+      "rule": "Routing Topology Rule(Topology=Shortest) (All)",
+      "violations": 0
+    },
+    {
+      "rule": "Hole Size Constraint (Min=1mil) (Max=157.48mil) (All)",
+      "violations": 0
+    },
+    {
+      "rule": "Hole To Hole Clearance (Gap=10mil) (All),(All)",
+      "violations": 0
+    },
+    {
+      "rule": "Minimum Solder Mask Sliver (Gap=10mil) (All),(All)",
+      "violations": 0
+    },
+    {
+      "rule": "Silk To Solder Mask (Clearance=10mil) (IsPad),(All)",
+      "violations": 0
+    },
+    {
+      "rule": "Silk to Silk (Clearance=10mil) (All),(All)",
+      "violations": 0
+    },
+    {
+      "rule": "Net Antennae (Tolerance=0mil) (All)",
+      "violations": 0
+    },
+    {
+      "rule": "Height Constraint (Min=0mil) (Max=1000mil) (Prefered=500mil) (All)",
+      "violations": 0
+    }
+  ],
+  "report_rules_add_up": true,
+  "report_stopped_at_limit": false
+}

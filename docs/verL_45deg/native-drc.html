@@ -1,0 +1,528 @@
+<html>
+<head>
+<META http-equiv="Content-Type" content="text/html">
+<style type="text/css">
+        h1, h2, h3, h4, h5, h6 {
+			font-family : segoe ui;
+			color : black;
+			background-color : #EDE7D9;
+            padding: 0.3em;
+        }
+
+		h1 {
+			font-size: 1.2em;
+		}
+
+		h2 {
+			font-size: 1.2em;
+		}
+
+        body {
+			font-family : segoe ui;
+        }
+
+        td, th {
+            padding: 0.5em;
+			text-align : left;
+			width: 10em;
+        }
+        th {
+			background-color : #EEEEEE;
+
+        }
+        th.column1, td.column1 {
+            text-align: left;
+            width : auto;
+        }
+        table {
+            width : 100%;
+			font-size: 0.9em;
+        }
+
+        .DRC_summary_header {
+            padding-bottom : 0.1em;
+            border : 0px solid black;
+            width: 100%;
+			align: left;
+        }
+
+        .DRC_summary_header_col1,
+        .DRC_summary_header_col2,
+        .DRC_summary_header_col3  {
+            color : black;
+            font-size:100%;
+                        padding : 0em;
+            padding-top : 0.2em;
+            padding-bottom 0.2em;
+            border : 0px solid black;
+            vertical-align: top;
+			text-align: left;
+        }
+
+        .DRC_summary_header_col1 {
+			font-weight: bold;
+			width: 8em;
+        }
+
+        .DRC_summary_header_col2 {
+			width: 0.1em;
+
+        }
+
+        .DRC_summary_header_col3 {
+			width : auto;
+        }
+
+        .header_holder  {
+        Width = 100%;
+        border = 0px solid green;
+        padding = 0;
+        }
+
+
+        .front_matter, .front_matter_column1, .front_matter_column2, .front_matter_column3
+                {
+            left:0;
+            top:0;
+			padding: 0em;
+            padding-top : 0.1em;
+            border : 0px solid black;
+            width : 100%;
+            vertical-align: top;
+            text-align: left;
+        }
+
+        .front_matter_column1 {
+            width : 8em;
+			font-weight: bold;
+        }
+
+        .front_matter_column2 {
+            width: 0.1em;
+        }
+
+        .front_matter_column3 {
+            width         : auto;
+        }
+
+        .total_column1, .total_column {
+            font-weight : bold;
+        }
+        .total_column1 {
+			text-align : left;
+        }
+        .warning, .error {
+            color : red;
+            font-weight : bold;
+        }
+        tr.onmouseout_odd {
+			background-color : #white;
+        }
+        tr.onmouseout_even {
+			background-color : #FAFAFA;
+        }
+        tr.onmouseover_odd, tr.onmouseover_even {
+			background-color : #EEEEEE;
+        }
+        a:link, a:visited, .q a:link,.q a:active,.q {
+            color: #21489e;
+        }
+        a:link.callback, a:visited.callback {
+            color: #21489e;
+        }
+        p.contents_level1 {
+            font-weight : bold;
+            font-size : 110%;
+            margin : 0.5em;
+        }
+        p.contents_level2 {
+            position : relative;
+            left : 20px;
+            margin : 0.5em;
+        }
+    </style><script type="text/javascript">
+        function coordToMils(coord) {
+            var number = coord / 10000;
+
+            if (number != number.toFixed(3))
+                number = number.toFixed(3);
+
+            return number + 'mil'
+        }
+
+        function coordToMM(coord) {
+            var number = 0.0254 * coord / 10000;
+
+            if (number != number.toFixed(4))
+                number = number.toFixed(4);
+
+            return number + 'mm'
+        }
+
+        function convertCoord(coordNode, units) {
+            for (var i = 0; i < coordNode.childNodes.length; i++) {
+                coordNode.removeChild(coordNode.childNodes[i]);
+            }
+
+            var coord = coordNode.getAttribute('value');
+            if (coord != null) {
+                if (units == 'mm') {
+                    textNode = document.createTextNode(coordToMM(coord));
+                    coordNode.appendChild(textNode);
+                } else if (units == 'mil') {
+                    textNode = document.createTextNode(coordToMils(coord));
+                    coordNode.appendChild(textNode);
+                }
+            }
+        }
+
+        function convertUnits(unitNode, units) {
+            for (var i = 0; i < unitNode.childNodes.length; i++) {
+                unitNode.removeChild(unitNode.childNodes[i]);
+            }
+
+            textNode = document.createTextNode(units);
+            unitNode.appendChild(textNode);
+        }
+
+        function changeUnits(radio_input, units) {
+            if (radio_input.checked) {
+
+                var elements = document.getElementsByName('coordinate');
+                if (elements) {
+                    for (var i = 0; i < elements.length; i++) {
+                        convertCoord(elements[i], units);
+                    }
+                }
+
+                var elements = document.getElementsByName('units');
+                if (elements) {
+                    for (var i = 0; i < elements.length; i++) {
+                        convertUnits(elements[i], units);
+                    }
+                }
+            }
+        }
+    </script></head>
+<body onload=""><img ALT="Altium" src="
+			file://C:\Users\Public\Documents\Altium\AD23\Templates\AD_logo.png
+        "><h1>Design Rule Verification Report</h1>
+<table class="header_holder">
+<td class="column1">
+<table class="front_matter">
+<tr class="front_matter">
+<td class="front_matter_column1">Date:</td>
+<td class="front_matter_column2"></td>
+<td class="front_matter_column3">2026/12/14</td>
+</tr>
+<tr class="front_matter">
+<td class="front_matter_column1">Time:</td>
+<td class="front_matter_column2"></td>
+<td class="front_matter_column3">¤U¤È 03:28:18</td>
+</tr>
+<tr class="front_matter">
+<td class="front_matter_column1">Elapsed Time:</td>
+<td class="front_matter_column2"></td>
+<td class="front_matter_column3">00:00:01</td>
+</tr>
+<tr class="front_matter">
+<td class="front_matter_column1">Filename:</td>
+<td class="front_matter_column2"></td>
+<td class="front_matter_column3"><a href="file:///QuarterBridge_verL.PcbDoc" class="file"><acronym title="QuarterBridge_verL.PcbDoc">QuarterBridge_verL.PcbDoc</acronym></a></td>
+</tr>
+</table>
+</td>
+<td class="column2">
+<table class="DRC_summary_header">
+<tr>
+<td class="DRC_summary_header_col1">Warnings:</td>
+<td class="DRC_summary_header_col2"></td>
+<td class="DRC_summary_header_col3">0</td></tr>
+<tr>
+<td class="DRC_summary_header_col1">Rule Violations:</td>
+<td class="DRC_summary_header_col2"></td>
+<td class="DRC_summary_header_col3" style="color : red">66</td></tr>
+</table>
+</td>
+</table><a name="ID2BNSK4DGQ20QNWSOKWGRV1B2PF4LJEGJOKZF05M2V20IYWDAZ4XB"><h2>Summary</h2></a><table>
+<tr>
+<th class="column1">Warnings</th>
+<th class="column2">Count</th>
+</tr>
+<tr>
+<td style="font-weight : bold; text-align : right" class="column1">Total</td>
+<td style="font-weight : bold" class="column2">0</td>
+</tr>
+</table><br><table>
+<tr>
+<th class="column1">Rule Violations</th>
+<th class="column2">Count</th>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="#IDPWWVYB0LY4EQWJWHLOVBRO0XM4KCL1LJH5SL0JLP31JSI1CXJNH">Clearance Constraint (Gap=78.74mil) (InNet('CHASSIS_GND')),(InNet('AGND_A') Or InNet('AGND_B'))</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="#ID3CM24XZT1XWYIB1D40VPZ3CSEM3TFZ1XE0HA3HLLLMXRMJD3440N">Clearance Constraint (Gap=7.874mil) (All),(All)</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="#ID40JJ1D3HAVGSFAQPQHFXSAVF5CQNDUP4UVJXMNGOC5GWS3JAZTBE">Short-Circuit Constraint (Allowed=No) (All),(All)</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="#IDE0ZOHIZHLTGSLW04VTBL3OY1OB0K2TCORUXSBOHBTGRJC1BPLJAN">Un-Routed Net Constraint ( (All) )</a></td>
+<td class="column2">66</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="#IDAFOZRMTUY1L5I44M32PQ2KYFWIEWVABPSNVDTLFAC3Z0RSGL3COE">Modified Polygon (Allow modified: No), (Allow shelved: No)</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="#IDZTAWTIRUJBFRHHLPY1GDCHR2PLCLCDQD0OWMPPL4NV0XXFXGUVUD">Width Constraint (Min=8mil) (Max=40mil) (Preferred=24mil) (InNet('CHASSIS_GND'))</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="#IDZX3Z01KBWCQNPQODSMXKFI5W54HO1Z20RX3PELBLCAXGTK20G1C">Width Constraint (Min=7.874mil) (Max=23.622mil) (Preferred=7.874mil) (All)</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="#IDWXZE5IHD0JVIOL4GVWIJSOA3FNWHTHWHTHNJKP13VMOUHERR1M">Routing Topology Rule(Topology=Shortest) (All)</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="#IDBDCWJWGSNDW2DY2UTA0KDEAHHLUKYPJKXADKESGFBACHORR2IHV">Hole Size Constraint (Min=1mil) (Max=157.48mil) (All)</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="#ID0AQVGFCWCLYIMJG3RWDEDSG2UHQ3FX0HYSWRJ4D4VPRG0FUZUVIE">Hole To Hole Clearance (Gap=10mil) (All),(All)</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="#IDM1GH1LNFSHD5IBDPOD54QTZYWPVNARLVVDIDHVDFUNK2FYHSEUPE">Minimum Solder Mask Sliver (Gap=10mil) (All),(All)</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="#IDQURQRXRSQCRRP1R1HEJY0GMOWG2NKPHD14OCD5KR3DW11OWU4Y3P">Silk To Solder Mask (Clearance=10mil) (IsPad),(All)</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="#IDUHAUQ1EON453N5HLR4TVWAFDRDFVD2PH5ARMQEFAQYHTYUI33QAD">Silk to Silk (Clearance=10mil) (All),(All)</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="#ID3OT54E2DYNCPIET3GIP5QPLT5J0HN2NIZKSQP2PQGK2AGIYELJRI">Net Antennae (Tolerance=0mil) (All)</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="#ID4O0MDF5MTDB2IBARRCEFJJ2BZKYMHGUJTW1L3BCDQZN253RJXYFK">Height Constraint (Min=0mil) (Max=1000mil) (Prefered=500mil) (All)</a></td>
+<td class="column2">0</td>
+</tr>
+<tr>
+<td style="font-weight : bold; text-align : right" class="column1">Total</td>
+<td style="font-weight : bold" class="column2">66</td>
+</tr>
+</table><br><a name="IDE0ZOHIZHLTGSLW04VTBL3OY1OB0K2TCORUXSBOHBTGRJC1BPLJAN"><table>
+<tr>
+<th style="text-align : left" colspan="1" class="rule">Un-Routed Net Constraint ( (All) )</th>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=752.362mil|Location2.X=903.543mil|Location1.Y=81.409mil|Location2.Y=132.59mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=752.362mil|Location2.X=903.543mil|Location1.Y=81.409mil|Location2.Y=132.59mil|Absolute=True">Un-Routed Net Constraint: Net AGND_A Between Pad J2-1(777.953mil,107mil) on Multi-Layer And Pad J2-3(877.953mil,107mil) on Multi-Layer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1152.362mil|Location2.X=1253.543mil|Location1.Y=181.41mil|Location2.Y=332.591mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1152.362mil|Location2.X=1253.543mil|Location1.Y=181.41mil|Location2.Y=332.591mil|Absolute=True">Un-Routed Net Constraint: Net AGND_A Between Pad J2-35(1177.953mil,307mil) on Multi-Layer And Pad J2-10(1227.953mil,207mil) on Multi-Layer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1252.362mil|Location2.X=1403.543mil|Location1.Y=81.409mil|Location2.Y=132.59mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1252.362mil|Location2.X=1403.543mil|Location1.Y=81.409mil|Location2.Y=132.59mil|Absolute=True">Un-Routed Net Constraint: Net AGND_A Between Pad J2-11(1277.953mil,107mil) on Multi-Layer And Pad J2-13(1377.953mil,107mil) on Multi-Layer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1152.362mil|Location2.X=1303.543mil|Location1.Y=81.409mil|Location2.Y=132.59mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1152.362mil|Location2.X=1303.543mil|Location1.Y=81.409mil|Location2.Y=132.59mil|Absolute=True">Un-Routed Net Constraint: Net AGND_A Between Pad J2-9(1177.953mil,107mil) on Multi-Layer And Pad J2-11(1277.953mil,107mil) on Multi-Layer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1302.362mil|Location2.X=1403.543mil|Location1.Y=81.409mil|Location2.Y=232.59mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1302.362mil|Location2.X=1403.543mil|Location1.Y=81.409mil|Location2.Y=232.59mil|Absolute=True">Un-Routed Net Constraint: Net AGND_A Between Pad J2-12(1327.953mil,207mil) on Multi-Layer And Pad J2-13(1377.953mil,107mil) on Multi-Layer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1252.362mil|Location2.X=1353.543mil|Location1.Y=181.41mil|Location2.Y=332.591mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1252.362mil|Location2.X=1353.543mil|Location1.Y=181.41mil|Location2.Y=332.591mil|Absolute=True">Un-Routed Net Constraint: Net AGND_A Between Pad J2-37(1277.953mil,307mil) on Multi-Layer And Pad J2-12(1327.953mil,207mil) on Multi-Layer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1402.362mil|Location2.X=1503.543mil|Location1.Y=81.409mil|Location2.Y=232.59mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1402.362mil|Location2.X=1503.543mil|Location1.Y=81.409mil|Location2.Y=232.59mil|Absolute=True">Un-Routed Net Constraint: Net AGND_B Between Pad J2-14(1427.953mil,207mil) on Multi-Layer And Pad J2-15(1477.953mil,107mil) on Multi-Layer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1452.362mil|Location2.X=1603.543mil|Location1.Y=81.409mil|Location2.Y=132.59mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1452.362mil|Location2.X=1603.543mil|Location1.Y=81.409mil|Location2.Y=132.59mil|Absolute=True">Un-Routed Net Constraint: Net AGND_B Between Pad J2-15(1477.953mil,107mil) on Multi-Layer And Pad J2-17(1577.953mil,107mil) on Multi-Layer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1502.362mil|Location2.X=1603.543mil|Location1.Y=81.409mil|Location2.Y=232.59mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1502.362mil|Location2.X=1603.543mil|Location1.Y=81.409mil|Location2.Y=232.59mil|Absolute=True">Un-Routed Net Constraint: Net AGND_B Between Pad J2-16(1527.953mil,207mil) on Multi-Layer And Pad J2-17(1577.953mil,107mil) on Multi-Layer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1452.362mil|Location2.X=1553.543mil|Location1.Y=181.41mil|Location2.Y=332.591mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1452.362mil|Location2.X=1553.543mil|Location1.Y=181.41mil|Location2.Y=332.591mil|Absolute=True">Un-Routed Net Constraint: Net AGND_B Between Pad J2-41(1477.953mil,307mil) on Multi-Layer And Pad J2-16(1527.953mil,207mil) on Multi-Layer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1552.362mil|Location2.X=1703.543mil|Location1.Y=81.409mil|Location2.Y=132.59mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1552.362mil|Location2.X=1703.543mil|Location1.Y=81.409mil|Location2.Y=132.59mil|Absolute=True">Un-Routed Net Constraint: Net AGND_B Between Pad J2-17(1577.953mil,107mil) on Multi-Layer And Pad J2-19(1677.953mil,107mil) on Multi-Layer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1602.362mil|Location2.X=1703.543mil|Location1.Y=81.409mil|Location2.Y=232.59mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1602.362mil|Location2.X=1703.543mil|Location1.Y=81.409mil|Location2.Y=232.59mil|Absolute=True">Un-Routed Net Constraint: Net AGND_B Between Pad J2-18(1627.953mil,207mil) on Multi-Layer And Pad J2-19(1677.953mil,107mil) on Multi-Layer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1552.362mil|Location2.X=1653.543mil|Location1.Y=181.41mil|Location2.Y=332.591mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1552.362mil|Location2.X=1653.543mil|Location1.Y=181.41mil|Location2.Y=332.591mil|Absolute=True">Un-Routed Net Constraint: Net AGND_B Between Pad J2-43(1577.953mil,307mil) on Multi-Layer And Pad J2-18(1627.953mil,207mil) on Multi-Layer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1652.362mil|Location2.X=1903.543mil|Location1.Y=81.409mil|Location2.Y=132.59mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1652.362mil|Location2.X=1903.543mil|Location1.Y=81.409mil|Location2.Y=132.59mil|Absolute=True">Un-Routed Net Constraint: Net AGND_B Between Pad J2-19(1677.953mil,107mil) on Multi-Layer And Pad J2-23(1877.953mil,107mil) on Multi-Layer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1852.362mil|Location2.X=2003.543mil|Location1.Y=81.409mil|Location2.Y=132.59mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1852.362mil|Location2.X=2003.543mil|Location1.Y=81.409mil|Location2.Y=132.59mil|Absolute=True">Un-Routed Net Constraint: Net AGND_B Between Pad J2-23(1877.953mil,107mil) on Multi-Layer And Pad J2-25(1977.953mil,107mil) on Multi-Layer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1952.362mil|Location2.X=2053.543mil|Location1.Y=81.409mil|Location2.Y=232.59mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1952.362mil|Location2.X=2053.543mil|Location1.Y=81.409mil|Location2.Y=232.59mil|Absolute=True">Un-Routed Net Constraint: Net AGND_B Between Pad J2-25(1977.953mil,107mil) on Multi-Layer And Pad J2-26(2027.953mil,207mil) on Multi-Layer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=852.362mil|Location2.X=1103.543mil|Location1.Y=81.409mil|Location2.Y=132.59mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=852.362mil|Location2.X=1103.543mil|Location1.Y=81.409mil|Location2.Y=132.59mil|Absolute=True">Un-Routed Net Constraint: Net AGND_A Between Pad J2-3(877.953mil,107mil) on Multi-Layer And Pad J2-7(1077.953mil,107mil) on Multi-Layer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1002.362mil|Location2.X=1103.543mil|Location1.Y=281.409mil|Location2.Y=432.591mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1002.362mil|Location2.X=1103.543mil|Location1.Y=281.409mil|Location2.Y=432.591mil|Absolute=True">Un-Routed Net Constraint: Net AGND_A Between Pad J2-32(1027.953mil,407mil) on Multi-Layer And Pad J2-33(1077.953mil,307mil) on Multi-Layer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1002.362mil|Location2.X=1153.543mil|Location1.Y=381.409mil|Location2.Y=432.591mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1002.362mil|Location2.X=1153.543mil|Location1.Y=381.409mil|Location2.Y=432.591mil|Absolute=True">Un-Routed Net Constraint: Net AGND_A Between Pad J2-32(1027.953mil,407mil) on Multi-Layer And Pad J2-34(1127.953mil,407mil) on Multi-Layer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1052.362mil|Location2.X=1153.543mil|Location1.Y=181.41mil|Location2.Y=332.591mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1052.362mil|Location2.X=1153.543mil|Location1.Y=181.41mil|Location2.Y=332.591mil|Absolute=True">Un-Routed Net Constraint: Net AGND_A Between Pad J2-33(1077.953mil,307mil) on Multi-Layer And Pad J2-8(1127.953mil,207mil) on Multi-Layer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1102.362mil|Location2.X=1203.543mil|Location1.Y=281.409mil|Location2.Y=432.591mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1102.362mil|Location2.X=1203.543mil|Location1.Y=281.409mil|Location2.Y=432.591mil|Absolute=True">Un-Routed Net Constraint: Net AGND_A Between Pad J2-34(1127.953mil,407mil) on Multi-Layer And Pad J2-35(1177.953mil,307mil) on Multi-Layer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1102.362mil|Location2.X=1253.543mil|Location1.Y=381.409mil|Location2.Y=432.591mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1102.362mil|Location2.X=1253.543mil|Location1.Y=381.409mil|Location2.Y=432.591mil|Absolute=True">Un-Routed Net Constraint: Net AGND_A Between Pad J2-34(1127.953mil,407mil) on Multi-Layer And Pad J2-36(1227.953mil,407mil) on Multi-Layer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1202.362mil|Location2.X=1353.543mil|Location1.Y=381.409mil|Location2.Y=432.591mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1202.362mil|Location2.X=1353.543mil|Location1.Y=381.409mil|Location2.Y=432.591mil|Absolute=True">Un-Routed Net Constraint: Net AGND_A Between Pad J2-36(1227.953mil,407mil) on Multi-Layer And Pad J2-38(1327.953mil,407mil) on Multi-Layer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1302.362mil|Location2.X=1403.543mil|Location1.Y=281.409mil|Location2.Y=432.591mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1302.362mil|Location2.X=1403.543mil|Location1.Y=281.409mil|Location2.Y=432.591mil|Absolute=True">Un-Routed Net Constraint: Net AGND_A Between Pad J2-38(1327.953mil,407mil) on Multi-Layer And Pad J2-39(1377.953mil,307mil) on Multi-Layer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1352.362mil|Location2.X=1403.543mil|Location1.Y=281.409mil|Location2.Y=532.591mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1352.362mil|Location2.X=1403.543mil|Location1.Y=281.409mil|Location2.Y=532.591mil|Absolute=True">Un-Routed Net Constraint: Net AGND_A Between Pad J2-39(1377.953mil,307mil) on Multi-Layer And Pad J2-63(1377.953mil,507mil) on Multi-Layer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1402.362mil|Location2.X=1553.543mil|Location1.Y=381.409mil|Location2.Y=432.591mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1402.362mil|Location2.X=1553.543mil|Location1.Y=381.409mil|Location2.Y=432.591mil|Absolute=True">Un-Routed Net Constraint: Net AGND_B Between Pad J2-40(1427.953mil,407mil) on Multi-Layer And Pad J2-42(1527.953mil,407mil) on Multi-Layer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1502.362mil|Location2.X=1603.543mil|Location1.Y=281.409mil|Location2.Y=432.591mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1502.362mil|Location2.X=1603.543mil|Location1.Y=281.409mil|Location2.Y=432.591mil|Absolute=True">Un-Routed Net Constraint: Net AGND_B Between Pad J2-42(1527.953mil,407mil) on Multi-Layer And Pad J2-43(1577.953mil,307mil) on Multi-Layer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1502.362mil|Location2.X=1653.543mil|Location1.Y=381.409mil|Location2.Y=432.591mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1502.362mil|Location2.X=1653.543mil|Location1.Y=381.409mil|Location2.Y=432.591mil|Absolute=True">Un-Routed Net Constraint: Net AGND_B Between Pad J2-42(1527.953mil,407mil) on Multi-Layer And Pad J2-44(1627.953mil,407mil) on Multi-Layer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1602.362mil|Location2.X=1703.543mil|Location1.Y=281.409mil|Location2.Y=432.591mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1602.362mil|Location2.X=1703.543mil|Location1.Y=281.409mil|Location2.Y=432.591mil|Absolute=True">Un-Routed Net Constraint: Net AGND_B Between Pad J2-44(1627.953mil,407mil) on Multi-Layer And Pad J2-45(1677.953mil,307mil) on Multi-Layer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1602.362mil|Location2.X=1753.543mil|Location1.Y=381.409mil|Location2.Y=432.591mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1602.362mil|Location2.X=1753.543mil|Location1.Y=381.409mil|Location2.Y=432.591mil|Absolute=True">Un-Routed Net Constraint: Net AGND_B Between Pad J2-44(1627.953mil,407mil) on Multi-Layer And Pad J2-46(1727.953mil,407mil) on Multi-Layer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1702.362mil|Location2.X=2003.543mil|Location1.Y=381.409mil|Location2.Y=532.591mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1702.362mil|Location2.X=2003.543mil|Location1.Y=381.409mil|Location2.Y=532.591mil|Absolute=True">Un-Routed Net Constraint: Net AGND_B Between Pad J2-46(1727.953mil,407mil) on Multi-Layer And Pad J2-75(1977.953mil,507mil) on Multi-Layer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1352.362mil|Location2.X=1403.543mil|Location1.Y=481.409mil|Location2.Y=732.591mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1352.362mil|Location2.X=1403.543mil|Location1.Y=481.409mil|Location2.Y=732.591mil|Absolute=True">Un-Routed Net Constraint: Net AGND_A Between Pad J2-63(1377.953mil,507mil) on Multi-Layer And Pad J2-88(1377.953mil,707mil) on Multi-Layer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1052.362mil|Location2.X=1203.543mil|Location1.Y=81.409mil|Location2.Y=132.59mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1052.362mil|Location2.X=1203.543mil|Location1.Y=81.409mil|Location2.Y=132.59mil|Absolute=True">Un-Routed Net Constraint: Net AGND_A Between Pad J2-7(1077.953mil,107mil) on Multi-Layer And Pad J2-9(1177.953mil,107mil) on Multi-Layer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1877.953mil|Location2.X=2440.551mil|Location1.Y=407mil|Location2.Y=739.764mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1877.953mil|Location2.X=2440.551mil|Location1.Y=407mil|Location2.Y=739.764mil|Absolute=True">Un-Routed Net Constraint: Net AGND_B Between Pad J2-75(1977.953mil,507mil) on Multi-Layer And Track (2340.551mil,639.764mil)(2494.095mil,462.598mil) on BottomLayer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1102.362mil|Location2.X=1203.543mil|Location1.Y=81.409mil|Location2.Y=232.59mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1102.362mil|Location2.X=1203.543mil|Location1.Y=81.409mil|Location2.Y=232.59mil|Absolute=True">Un-Routed Net Constraint: Net AGND_A Between Pad J2-8(1127.953mil,207mil) on Multi-Layer And Pad J2-9(1177.953mil,107mil) on Multi-Layer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1204.725mil|Location2.X=1403.543mil|Location1.Y=681.409mil|Location2.Y=1210.039mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1204.725mil|Location2.X=1403.543mil|Location1.Y=681.409mil|Location2.Y=1210.039mil|Absolute=True">Un-Routed Net Constraint: Net AGND_A Between Pad RB7-2(1240.158mil,1187.402mil) on TopLayer And Pad J2-88(1377.953mil,707mil) on Multi-Layer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2330.709mil|Location2.X=2401.575mil|Location1.Y=1164.764mil|Location2.Y=1210.039mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2330.709mil|Location2.X=2401.575mil|Location1.Y=1164.764mil|Location2.Y=1210.039mil|Absolute=True">Un-Routed Net Constraint: Net AGND_B Between Pad RB10-2(2366.142mil,1187.402mil) on BottomLayer And Pad RB9-2(2366.142mil,1187.402mil) on TopLayer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2047.244mil|Location2.X=2118.11mil|Location1.Y=1164.764mil|Location2.Y=1210.039mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2047.244mil|Location2.X=2118.11mil|Location1.Y=1164.764mil|Location2.Y=1210.039mil|Absolute=True">Un-Routed Net Constraint: Net AGND_B Between Pad RB12-2(2082.677mil,1187.402mil) on BottomLayer And Pad RB11-2(2082.677mil,1187.402mil) on TopLayer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2047.244mil|Location2.X=2244.094mil|Location1.Y=1164.764mil|Location2.Y=1210.039mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2047.244mil|Location2.X=2244.094mil|Location1.Y=1164.764mil|Location2.Y=1210.039mil|Absolute=True">Un-Routed Net Constraint: Net AGND_B Between Pad RB11-2(2082.677mil,1187.402mil) on TopLayer And Pad RC11-1(2208.661mil,1187.402mil) on TopLayer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1889.764mil|Location2.X=2118.11mil|Location1.Y=1164.764mil|Location2.Y=1210.039mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1889.764mil|Location2.X=2118.11mil|Location1.Y=1164.764mil|Location2.Y=1210.039mil|Absolute=True">Un-Routed Net Constraint: Net AGND_B Between Pad RC13-1(1925.197mil,1187.402mil) on TopLayer And Pad RB11-2(2082.677mil,1187.402mil) on TopLayer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=354.331mil|Location2.X=425.197mil|Location1.Y=1164.764mil|Location2.Y=1210.039mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=354.331mil|Location2.X=425.197mil|Location1.Y=1164.764mil|Location2.Y=1210.039mil|Absolute=True">Un-Routed Net Constraint: Net AGND_A Between Pad RB2-2(389.764mil,1187.402mil) on BottomLayer And Pad RB1-2(389.764mil,1187.402mil) on TopLayer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=228.346mil|Location2.X=425.197mil|Location1.Y=1164.764mil|Location2.Y=1210.039mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=228.346mil|Location2.X=425.197mil|Location1.Y=1164.764mil|Location2.Y=1210.039mil|Absolute=True">Un-Routed Net Constraint: Net AGND_A Between Pad RC1-1(263.779mil,1187.402mil) on TopLayer And Pad RB1-2(389.764mil,1187.402mil) on TopLayer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=354.331mil|Location2.X=582.677mil|Location1.Y=1164.764mil|Location2.Y=1210.039mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=354.331mil|Location2.X=582.677mil|Location1.Y=1164.764mil|Location2.Y=1210.039mil|Absolute=True">Un-Routed Net Constraint: Net AGND_A Between Pad RB1-2(389.764mil,1187.402mil) on TopLayer And Pad RC3-1(547.244mil,1187.402mil) on TopLayer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1763.78mil|Location2.X=1834.646mil|Location1.Y=1164.764mil|Location2.Y=1210.039mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1763.78mil|Location2.X=1834.646mil|Location1.Y=1164.764mil|Location2.Y=1210.039mil|Absolute=True">Un-Routed Net Constraint: Net AGND_B Between Pad RB14-2(1799.213mil,1187.402mil) on BottomLayer And Pad RB13-2(1799.213mil,1187.402mil) on TopLayer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1606.299mil|Location2.X=1834.646mil|Location1.Y=1164.764mil|Location2.Y=1210.039mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1606.299mil|Location2.X=1834.646mil|Location1.Y=1164.764mil|Location2.Y=1210.039mil|Absolute=True">Un-Routed Net Constraint: Net AGND_B Between Pad RC15-1(1641.732mil,1187.402mil) on TopLayer And Pad RB13-2(1799.213mil,1187.402mil) on TopLayer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1763.78mil|Location2.X=1960.63mil|Location1.Y=1164.764mil|Location2.Y=1210.039mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1763.78mil|Location2.X=1960.63mil|Location1.Y=1164.764mil|Location2.Y=1210.039mil|Absolute=True">Un-Routed Net Constraint: Net AGND_B Between Pad RB14-2(1799.213mil,1187.402mil) on BottomLayer And Pad RC14-1(1925.197mil,1187.402mil) on BottomLayer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1480.315mil|Location2.X=1551.181mil|Location1.Y=1164.764mil|Location2.Y=1210.039mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1480.315mil|Location2.X=1551.181mil|Location1.Y=1164.764mil|Location2.Y=1210.039mil|Absolute=True">Un-Routed Net Constraint: Net AGND_B Between Pad RB16-2(1515.748mil,1187.402mil) on BottomLayer And Pad RB15-2(1515.748mil,1187.402mil) on TopLayer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1480.315mil|Location2.X=1677.165mil|Location1.Y=1164.764mil|Location2.Y=1210.039mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1480.315mil|Location2.X=1677.165mil|Location1.Y=1164.764mil|Location2.Y=1210.039mil|Absolute=True">Un-Routed Net Constraint: Net AGND_B Between Pad RB15-2(1515.748mil,1187.402mil) on TopLayer And Pad RC15-1(1641.732mil,1187.402mil) on TopLayer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=637.795mil|Location2.X=708.661mil|Location1.Y=1164.764mil|Location2.Y=1210.039mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=637.795mil|Location2.X=708.661mil|Location1.Y=1164.764mil|Location2.Y=1210.039mil|Absolute=True">Un-Routed Net Constraint: Net AGND_A Between Pad RB4-2(673.228mil,1187.402mil) on BottomLayer And Pad RB3-2(673.228mil,1187.402mil) on TopLayer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=511.811mil|Location2.X=708.661mil|Location1.Y=1164.764mil|Location2.Y=1210.039mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=511.811mil|Location2.X=708.661mil|Location1.Y=1164.764mil|Location2.Y=1210.039mil|Absolute=True">Un-Routed Net Constraint: Net AGND_A Between Pad RC4-1(547.244mil,1187.402mil) on BottomLayer And Pad RB4-2(673.228mil,1187.402mil) on BottomLayer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=637.795mil|Location2.X=866.142mil|Location1.Y=1164.764mil|Location2.Y=1210.039mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=637.795mil|Location2.X=866.142mil|Location1.Y=1164.764mil|Location2.Y=1210.039mil|Absolute=True">Un-Routed Net Constraint: Net AGND_A Between Pad RB4-2(673.228mil,1187.402mil) on BottomLayer And Pad RC6-1(830.709mil,1187.402mil) on BottomLayer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=921.26mil|Location2.X=992.126mil|Location1.Y=1164.764mil|Location2.Y=1210.039mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=921.26mil|Location2.X=992.126mil|Location1.Y=1164.764mil|Location2.Y=1210.039mil|Absolute=True">Un-Routed Net Constraint: Net AGND_A Between Pad RB6-2(956.693mil,1187.402mil) on BottomLayer And Pad RB5-2(956.693mil,1187.402mil) on TopLayer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=795.276mil|Location2.X=992.126mil|Location1.Y=1164.764mil|Location2.Y=1210.039mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=795.276mil|Location2.X=992.126mil|Location1.Y=1164.764mil|Location2.Y=1210.039mil|Absolute=True">Un-Routed Net Constraint: Net AGND_A Between Pad RC6-1(830.709mil,1187.402mil) on BottomLayer And Pad RB6-2(956.693mil,1187.402mil) on BottomLayer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=921.26mil|Location2.X=1149.606mil|Location1.Y=1164.764mil|Location2.Y=1210.039mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=921.26mil|Location2.X=1149.606mil|Location1.Y=1164.764mil|Location2.Y=1210.039mil|Absolute=True">Un-Routed Net Constraint: Net AGND_A Between Pad RB6-2(956.693mil,1187.402mil) on BottomLayer And Pad RC8-1(1114.173mil,1187.402mil) on BottomLayer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1204.725mil|Location2.X=1275.591mil|Location1.Y=1164.764mil|Location2.Y=1210.039mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1204.725mil|Location2.X=1275.591mil|Location1.Y=1164.764mil|Location2.Y=1210.039mil|Absolute=True">Un-Routed Net Constraint: Net AGND_A Between Pad RB8-2(1240.158mil,1187.402mil) on BottomLayer And Pad RB7-2(1240.158mil,1187.402mil) on TopLayer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1078.74mil|Location2.X=1275.591mil|Location1.Y=1164.764mil|Location2.Y=1210.039mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1078.74mil|Location2.X=1275.591mil|Location1.Y=1164.764mil|Location2.Y=1210.039mil|Absolute=True">Un-Routed Net Constraint: Net AGND_A Between Pad RC8-1(1114.173mil,1187.402mil) on BottomLayer And Pad RB8-2(1240.158mil,1187.402mil) on BottomLayer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2173.228mil|Location2.X=2401.575mil|Location1.Y=1164.764mil|Location2.Y=1210.039mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2173.228mil|Location2.X=2401.575mil|Location1.Y=1164.764mil|Location2.Y=1210.039mil|Absolute=True">Un-Routed Net Constraint: Net AGND_B Between Pad RC11-1(2208.661mil,1187.402mil) on TopLayer And Pad RB9-2(2366.142mil,1187.402mil) on TopLayer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2330.709mil|Location2.X=2527.559mil|Location1.Y=1164.764mil|Location2.Y=1210.039mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2330.709mil|Location2.X=2527.559mil|Location1.Y=1164.764mil|Location2.Y=1210.039mil|Absolute=True">Un-Routed Net Constraint: Net AGND_B Between Pad RB9-2(2366.142mil,1187.402mil) on TopLayer And Pad RC9-1(2492.126mil,1187.402mil) on TopLayer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2456.693mil|Location2.X=2527.559mil|Location1.Y=1164.764mil|Location2.Y=1210.039mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2456.693mil|Location2.X=2527.559mil|Location1.Y=1164.764mil|Location2.Y=1210.039mil|Absolute=True">Un-Routed Net Constraint: Net AGND_B Between Pad RC10-1(2492.126mil,1187.402mil) on BottomLayer And Pad RC9-1(2492.126mil,1187.402mil) on TopLayer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=228.346mil|Location2.X=299.212mil|Location1.Y=1164.764mil|Location2.Y=1210.039mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=228.346mil|Location2.X=299.212mil|Location1.Y=1164.764mil|Location2.Y=1210.039mil|Absolute=True">Un-Routed Net Constraint: Net AGND_A Between Pad RC2-1(263.779mil,1187.402mil) on BottomLayer And Pad RC1-1(263.779mil,1187.402mil) on TopLayer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2173.228mil|Location2.X=2244.094mil|Location1.Y=1164.764mil|Location2.Y=1210.039mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=2173.228mil|Location2.X=2244.094mil|Location1.Y=1164.764mil|Location2.Y=1210.039mil|Absolute=True">Un-Routed Net Constraint: Net AGND_B Between Pad RC12-1(2208.661mil,1187.402mil) on BottomLayer And Pad RC11-1(2208.661mil,1187.402mil) on TopLayer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1889.764mil|Location2.X=1960.63mil|Location1.Y=1164.764mil|Location2.Y=1210.039mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1889.764mil|Location2.X=1960.63mil|Location1.Y=1164.764mil|Location2.Y=1210.039mil|Absolute=True">Un-Routed Net Constraint: Net AGND_B Between Pad RC14-1(1925.197mil,1187.402mil) on BottomLayer And Pad RC13-1(1925.197mil,1187.402mil) on TopLayer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1606.299mil|Location2.X=1677.165mil|Location1.Y=1164.764mil|Location2.Y=1210.039mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1606.299mil|Location2.X=1677.165mil|Location1.Y=1164.764mil|Location2.Y=1210.039mil|Absolute=True">Un-Routed Net Constraint: Net AGND_B Between Pad RC16-1(1641.732mil,1187.402mil) on BottomLayer And Pad RC15-1(1641.732mil,1187.402mil) on TopLayer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=511.811mil|Location2.X=582.677mil|Location1.Y=1164.764mil|Location2.Y=1210.039mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=511.811mil|Location2.X=582.677mil|Location1.Y=1164.764mil|Location2.Y=1210.039mil|Absolute=True">Un-Routed Net Constraint: Net AGND_A Between Pad RC4-1(547.244mil,1187.402mil) on BottomLayer And Pad RC3-1(547.244mil,1187.402mil) on TopLayer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=795.276mil|Location2.X=866.142mil|Location1.Y=1164.764mil|Location2.Y=1210.039mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=795.276mil|Location2.X=866.142mil|Location1.Y=1164.764mil|Location2.Y=1210.039mil|Absolute=True">Un-Routed Net Constraint: Net AGND_A Between Pad RC6-1(830.709mil,1187.402mil) on BottomLayer And Pad RC5-1(830.709mil,1187.402mil) on TopLayer </acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1078.74mil|Location2.X=1149.606mil|Location1.Y=1164.764mil|Location2.Y=1210.039mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=QuarterBridge_verL.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=1078.74mil|Location2.X=1149.606mil|Location1.Y=1164.764mil|Location2.Y=1210.039mil|Absolute=True">Un-Routed Net Constraint: Net AGND_A Between Pad RC8-1(1114.173mil,1187.402mil) on BottomLayer And Pad RC7-1(1114.173mil,1187.402mil) on TopLayer </acronym></a><br></td>
+</tr>
+</table></a><hr color="#EEEEEE"><a href="#top" style="font-size: 0.9em">Back to top</a><br><br></body>
+</html>

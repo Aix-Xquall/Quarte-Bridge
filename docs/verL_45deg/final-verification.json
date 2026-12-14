@@ -1,0 +1,46 @@
+{
+  "locations": {
+    "CCH_B1": {
+      "x_mm": 64.99999954,
+      "y_mm": 11.74999936,
+      "rotation": 180.0
+    },
+    "CCH_A1": {
+      "x_mm": 5.00000016,
+      "y_mm": 11.74999936,
+      "rotation": 0.0
+    }
+  },
+  "other_components_and_pads_preserved": true,
+  "arcs_preserved": 256,
+  "signal_routes_preserved": true,
+  "unchanged_fields": [
+    "outline",
+    "cutouts",
+    "layers",
+    "arcs",
+    "vias",
+    "regions",
+    "net_classes",
+    "diff_pairs",
+    "rules",
+    "rooms"
+  ],
+  "original_verL_files_unchanged": true,
+  "tracks_before": 983,
+  "tracks_after": 985,
+  "readback_max_error_mil": 4.803149658982875e-05,
+  "signal_vias": 0,
+  "signal_nets_connected": 64,
+  "geometry_counts": {
+    "violations": 0,
+    "clearance": 0,
+    "mask_sliver": 0,
+    "checked_pairs": 2196,
+    "unevaluated_rules": 0
+  },
+  "existing_unrouted": {
+    "AGND_A": 34,
+    "AGND_B": 32
+  }
+}

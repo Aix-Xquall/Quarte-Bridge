@@ -5,6 +5,7 @@
 !/README.md
 !/RevK/
 !/verL/
+!/verL_45deg/
 !/docs/
 
 /RevK/*
@@ -24,6 +25,17 @@
 !/verL/*.PcbLib
 !/verL/connector-harness-pinout.csv
 !/verL/J2-channel-pinout.csv
+
+# Current verL routing variant: editable native sources only.
+/verL_45deg/*
+!/verL_45deg/README.md
+!/verL_45deg/*.PrjPcb
+!/verL_45deg/*.SchDoc
+!/verL_45deg/*.PcbDoc
+!/verL_45deg/*.SchLib
+!/verL_45deg/*.PcbLib
+!/verL_45deg/connector-harness-pinout.csv
+!/verL_45deg/J2-channel-pinout.csv
 
 # Altium generated files and local state
 *.PrjPcbStructure
