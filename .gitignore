@@ -6,6 +6,7 @@
 !/RevK/
 !/verL/
 !/verL_45deg/
+!/verL_32CH/
 !/docs/
 
 /RevK/*
@@ -36,6 +37,17 @@
 !/verL_45deg/*.PcbLib
 !/verL_45deg/connector-harness-pinout.csv
 !/verL_45deg/J2-channel-pinout.csv
+
+# 32-channel Altium project and supporting reference files.
+/verL_32CH/*
+!/verL_32CH/README.md
+!/verL_32CH/*.PrjPcb
+!/verL_32CH/*.SchDoc
+!/verL_32CH/QuarterBridge32-ConnectorR.PcbDoc
+!/verL_32CH/*.SchLib
+!/verL_32CH/*.PcbLib
+!/verL_32CH/connector-pinout.csv
+!/verL_32CH/verification.json
 
 # Altium generated files and local state
 *.PrjPcbStructure

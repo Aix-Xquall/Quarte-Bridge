@@ -1,0 +1,35 @@
+{
+  "pcb_file": "QuarterBridge32-ConnectorR.PcbDoc",
+  "pcb_sha256": "57263ad7a61914006b8a5fa04b325fa5985e183bdde4b691e38edc051e59027c",
+  "counts": {
+    "Components6": 118,
+    "Pads6": 532,
+    "Tracks6": 1850,
+    "Arcs6": 883,
+    "Vias6": 66,
+    "Regions6": 80
+  },
+  "connector_pins": 302,
+  "signal_nets": 128,
+  "new_signal_fillets": 360,
+  "fillet_radii_mm": {
+    "0.5": 340,
+    "0.1951": 12,
+    "0.3902": 8
+  },
+  "geometry_check": {
+    "violations": 0,
+    "clearance": 0,
+    "mask_sliver": 0,
+    "checked_pairs": 4856,
+    "unevaluated_rules": 0
+  },
+  "altium_erc_issues": 0,
+  "altium_live_drc_unrouted_by_net": {
+    "AGND_A": 34,
+    "AGND_B": 33,
+    "AGND_C": 35,
+    "AGND_D": 32
+  },
+  "altium_saved_copy_reopened": false
+}

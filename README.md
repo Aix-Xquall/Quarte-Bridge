@@ -1,6 +1,6 @@
 # Quarte-Bridge
 
-16 通道 Quarter Bridge 電路的 Altium Designer 設計來源。本機以 `Quarter Bridge` 同時作為工作目錄與 Git 根目錄，GitHub repository 名稱為 `Quarte-Bridge`。不同接頭／板型直接放在根目錄的 `RevK/`、`verL/`、`verL_45deg/`，各版本使用自己的元件庫。
+16／32 通道 Quarter Bridge 電路的 Altium Designer 設計來源。本機以 `Quarter Bridge` 同時作為工作目錄與 Git 根目錄，GitHub repository 名稱為 `Quarte-Bridge`。不同接頭／板型直接放在根目錄的 `RevK/`、`verL/`、`verL_45deg/`、`verL_32CH/`，各版本使用自己的元件庫。
 
 ```text
 Quarter Bridge/
@@ -10,6 +10,7 @@ Quarter Bridge/
 ├─ RevK/
 ├─ verL/
 ├─ verL_45deg/
+├─ verL_32CH/
 └─ docs/
 ```
 
@@ -18,6 +19,7 @@ Quarter Bridge/
 | RevK | [QuarterBridge_RevK.PrjPcb](RevK/QuarterBridge_RevK.PrjPcb) | 50 pin／78 pin D-sub 接頭配置 |
 | verL | [QuarterBridge_verL.PrjPcb](verL/QuarterBridge_verL.PrjPcb) | 51 pin BR／100 pin CBR Micro-D 接頭配置、獨立機殼接地電路圖 |
 | verL_45deg | [QuarterBridge_verL_45deg.PrjPcb](verL_45deg/QuarterBridge_verL_45deg.PrjPcb) | verL 的獨立佈線版本：R=0.50 mm 圓角、繞孔等距、CCH 移至 TVS 下方 |
+| verL_32CH | [QuarterBridge_verL_32CH.PrjPcb](verL_32CH/QuarterBridge_verL_32CH.PrjPcb) | 32 通道、四組獨立 AGND、J1–J4 訊號圓角 |
 
 [版本比較與驗證狀態](docs/version-comparison.md) · [維護方式](docs/repository-maintenance.md) · [MCP 安裝與使用](docs/mcp-installation.md)
 
